@@ -1,0 +1,255 @@
+EDIT STUDIO BG - phiên bản 1.7.2
+==============================
+
+MỞ APP
+  Bấm đúp "Edit Studio BG.exe". Không cần cài gì thêm.
+  Nếu phần AI báo "Máy thiếu bộ Microsoft Visual C++": tải và cài aka.ms/vs/17/release/vc_redist.x64.exe rồi mở lại app.
+  Muốn có biểu tượng ngoài màn hình: bấm phải vào file > Show more options > Send to > Desktop.
+
+AI DỰNG THEO VIDEO MẪU
+  Màn hình chính: bấm ô "AI dựng theo video mẫu", đặt tên phim. Trong phim đang mở: ba gạch > AI theo mẫu.
+  1. Chọn video mẫu. 2. Chọn thư mục file gốc. 3. Chọn thư mục nhạc. Bấm "Bắt đầu".
+  AI hiện các khuôn mặt hay gặp, viền vàng là cô dâu chú rể AI đoán. Bấm vào mặt để sửa, rồi bấm "Dựng phim".
+  Kết quả: trái là mẫu, phải là cảnh của bạn. Chưa ưng thì bấm "Cảnh khác".
+  Nhạc: có đúng bài của mẫu trong thư mục thì app đặt khớp từng nhịp. Không có thì lấy bài gần giống nhất
+  và dời điểm cắt về nhịp bài đó. App không tự tải nhạc trên mạng.
+  Tiếng của video mẫu chỉ để canh nhịp tạm, hãy thay bằng bài bạn có quyền dùng trước khi giao khách.
+  AI không làm lại màu, chữ, chỉnh tốc độ trong cảnh của mẫu. Đừng xoá thư mục AI cạnh app.
+
+NHẬP PROJECT XML TỪ PREMIERE, DAVINCI RESOLVE
+  Bên app kia: Premiere chọn File > Export > Final Cut Pro XML. Resolve: xuất timeline kiểu "FCP 7 XML".
+  Trong app: trang chủ > "Nhập project XML", hoặc ba gạch > Tệp > "Nhập project XML…", hoặc kéo file .xml thả vào app.
+  Đi theo: điểm cắt, rãnh, tốc độ, độ mờ, vị trí, tỉ lệ, xoay, âm lượng, keyframe, chuyển cảnh, chữ đơn giản.
+  Không đi theo: màu, hiệu ứng riêng của app kia, timeline lồng nhau. App báo rõ còn thiếu gì.
+  Thiếu file gốc: bấm "Chọn thư mục file gốc", app tự tìm theo tên trong cả thư mục con.
+
+XUẤT MP4 CHO NÉT
+  Chất lượng "Nét nhất": nén kỹ, file nặng, dùng để giao khách hoặc xem TV lớn. "YouTube": đăng mạng. "Nhẹ": gửi nhanh.
+  "Tăng nét hình khi xuất": Nét vừa hợp với đa số phim. Chỉ thấy trong file xuất, không thấy lúc dựng.
+  Hình đẹp nhất: xuất đúng cỡ quay (quay 4K thì xuất 4K), giao khách thì chọn H.264 vì máy nào cũng mở được.
+  H.265 10-bit giữ màu tốt hơn nhưng nhiều máy và TV cũ không mở được hoặc xem giật.
+  "Dừng phim ở hình cuối cùng": bật sẵn, bỏ đoạn cuối chỉ có nhạc mà không có hình (trước đây ra màn đen).
+  Dòng màu cam báo chỗ trống giữa phim: bấm vào giờ để tới đúng chỗ và lấp lại.
+
+KÍCH HOẠT BẰNG KEY
+  Lần đầu mở, app hiện mã máy. Bấm "Chép mã", gửi mã đó cho người cấp key.
+  Nhận key rồi: chép key, bấm "Dán key", bấm "Kích hoạt". Mỗi key dùng cho một máy.
+  Cài lại Windows hoặc đổi máy: mã máy đổi, cần xin key mới.
+  Gỡ key hoặc thử nhập lại: bấm ba gạch > Trợ giúp > "Gỡ key trên máy này". Phim và cài đặt giữ nguyên.
+
+GIAO DIỆN
+  Thanh trên: ba gạch (Tệp, Sửa, Phim, Tự dựng, Trợ giúp), trang chủ, rồi Kho, Dựng, Màu, Xuất.
+  Trang Dựng, góc trái: Thông số clip (có cột keyframe), Kho clip, Nguồn. Góc phải: Màu, Tiếng, Chữ.
+  Góc trái dưới: Hiệu ứng, Chuyển cảnh, Lịch sử (bấm một dòng để quay lại lúc đó).
+  Kéo khe giữa các bảng để đổi cỡ. Nút hình các ô ở góc phải trên: xếp lại như lúc đầu.
+  Bấm đúp clip trên timeline: mở bảng thông số của clip đó.
+  Trên hình: kéo chấm trắng ở góc để to nhỏ, kéo giữa hình để dời.
+
+TIẾNG HAI KÊNH L, R
+  Mỗi clip tiếng có hai sóng: L ở trên, R ở dưới. Chọn clip rồi mở tab Tiếng bên phải.
+  Mỗi kênh có âm lượng riêng, M = tắt kênh, S = chỉ nghe kênh đó.
+  Lấy tiếng từ: Cả hai, Chỉ L (hai loa đều nghe L, ví dụ mic cài áo), Chỉ R, Đổi L R.
+  "Tách L, R thành hai rãnh": L ở lại rãnh cũ, R sang rãnh khác để cắt và chỉnh riêng.
+  Xuất sang Premiere: phần chỉnh riêng từng kênh không đi theo, cần chỉnh lại bằng Audio Channels.
+
+LỚP ĐIỀU CHỈNH VÀ LUT
+  Thêm lớp: tab Hiệu ứng > bấm đúp "Lớp điều chỉnh". Lớp phủ hết phim, kéo hai đầu để thu ngắn.
+  Chọn lớp rồi mở tab Màu bên phải (hoặc trang Màu): mọi chỉnh sửa phủ lên các clip nằm dưới.
+  LUT: tab Màu > "Chọn LUT" > "Nhập LUT .cube" hoặc "Nhập cả thư mục". Có hình xem thử từng LUT.
+  Cách nhanh: chọn lớp, kéo file .cube từ thư mục Windows thả vào app. Clip hình cũng dùng LUT như vậy.
+  "Độ đậm LUT": giảm bớt màu LUT. Đường vàng trên lớp: độ đậm của cả lớp. Hai chấm tròn: vào dần, ra dần.
+  Vùng AI và làm da không dùng trên lớp điều chỉnh. Xuất sang Premiere: lớp này không đi theo.
+
+THỜI GIAN HIỆU ỨNG, MỞ NGANG
+  Chuyển cảnh và mở, đóng: bảng bên phải có Thời lượng, bốn nút Nhanh, Vừa, Chậm, 3 giây, và "Nhịp chạy"
+  (chậm rồi nhanh, nhanh rồi chậm, mềm hai đầu, rất mềm).
+  Hiệu ứng trên clip (nhoè, phát sáng, đen trắng...): cuộn xuống mục Hiệu ứng trong Thông số clip.
+  Kéo hai đầu thanh vàng để hiệu ứng chỉ chạy một đoạn; bấm đúp thanh: chạy cả clip.
+  "Vào dần", "Ra dần": hiệu ứng hiện lên và tắt đi trong bao lâu. Zoom chậm vào, ra: "Zoom trong" mấy giây.
+  Mở ngang: hai dải đen tách ra từ giữa, hình sáng dần. Nút "Mở ngang", "Đóng ngang" làm cho đầu và cuối phim.
+  Muốn cho từng clip: chọn clip rồi bấm kiểu Mở ngang, Ngang sắc, Kéo rèm, Cháy phim, Nháy máy ảnh...
+  Video hiệu ứng nền đen tải về: đặt lên rãnh V2, bấm phải > "Lớp phủ ánh sáng (bỏ nền đen)".
+
+KEYFRAME, CHUYỂN CẢNH, MỞ VÀ ĐÓNG
+  Vào dần, ra dần: kéo hai chấm tròn ở góc trên của clip, dùng cho cả hình và tiếng. Bấm đúp chấm: bỏ.
+  Đường vàng trên clip: kéo lên xuống để đổi âm lượng (tiếng) hoặc độ mờ (hình). Giữ Shift: chỉnh mịn.
+  Clip hình phải được chọn thì mới hiện đường này.
+  Thêm keyframe: Ctrl+bấm lên đường vàng. Kéo hình thoi để dời. Bấm phải: xoá, đi đều, đi mềm, giữ nguyên.
+  Muốn đường trên hình chỉnh tỉ lệ, xoay, vị trí: bấm phải vào clip > Đường trên clip.
+  Chuyển cảnh: hiện thành khung vàng ở chỗ nối. Bấm vào khung rồi chỉnh ở tab Chuyển cảnh bên phải,
+  kéo mép khung để đổi thời lượng, phím Delete để xoá. Có nút áp cho mọi chuyển cảnh.
+  Mở, đóng clip: chọn clip, góc trái dưới mở tab "Mở, đóng", chọn Mở, Đóng hoặc Cả hai rồi bấm kiểu.
+  Mở phim, Đóng phim: cả phim hiện dần từ đen ở đầu, chìm về đen ở cuối, tiếng đi theo.
+  Xuất sang Premiere: vào dần, ra dần và keyframe đi theo; kiểu mở, đóng đặc biệt thì không, app sẽ báo.
+
+TRANG CHỦ
+  Bấm "Tạo phim mới", đặt tên, chọn ổ lưu rồi bấm Tạo phim.
+  Bốn thẻ bên dưới làm nhanh: Tự dựng phim dài, Highlight theo nhạc, Chỉnh màu 10-bit, Mở phim có sẵn.
+  Phim đã làm hiện thành lưới ảnh: bấm để mở, bấm phải để bỏ vào thùng rác.
+  Thùng rác chỉ giữ file dự án, không đụng file quay gốc. Bấm phải để khôi phục.
+  Đang dựng muốn về trang chủ: bấm hình ngôi nhà góc trái trên.
+
+MÀU 10-BIT
+  Trang Màu đọc file quay gốc, tính màu 16-bit. Dòng chữ trên hình cho biết clip mấy bit.
+  Rê chuột trên hình để xem số R G B (0 đến 1023).
+  Biểu đồ: chọn 1, 2 hoặc 4 ô, mỗi ô đổi được loại. Kéo vạch để đổi cỡ.
+  Chấm vàng trên biểu tượng công cụ = công cụ đó đang được dùng ở nút này.
+  Kho màu: "Lưu màu clip này" rồi bấm vào ảnh để áp cho clip khác, phim khác.
+  Muốn file xuất giữ 10-bit: trang Xuất phim chọn H.265 10-bit. H.264 chỉ có 8-bit.
+
+TIMELINE TO NHỎ
+  Kéo vạch 5 chấm giữa hình và timeline: đổi chiều cao cả timeline. Bấm đúp: về như cũ.
+  Kéo hai đầu tròn của thanh dưới cùng: phóng to, thu nhỏ theo thời gian. "Cả phim": thấy hết.
+  Kéo vạch dưới tên rãnh V1, A1...: đổi chiều cao từng rãnh.
+
+DỰNG MỘT PHIM
+  1. Kéo thư mục footage và nhạc vào tab Kho clip bên trái.
+     App tự tạo bản nhẹ (góc phải trên cùng hiện tiến độ). Chấm xanh trên ảnh clip = đã xong.
+     Vẫn dựng được ngay trong lúc chờ.
+  2. Kéo clip xuống timeline. Hoặc bấm ba gạch > Tự dựng:
+     - Phim dài: xếp theo số thư mục, bỏ 2 giây đầu/cuối. Bật "Giữ tiếng" cho thư mục phần lễ.
+     - Highlight: cắt theo nhịp nhạc, tự chọn cảnh nét và ít rung.
+  3. Trang Màu (Shift+6): app tự chuyển sang FILE GỐC.
+  4. Trang Xuất phim (Shift+8): chọn độ phân giải, chất lượng rồi bấm Xuất phim.
+     Bấm dừng hoặc mất điện giữa chừng: xuất lại đúng tên file đó, app làm tiếp phần còn dở.
+
+TÁCH VÙNG BẰNG AI (trang Màu, cột trái, tab Vùng chỉnh)
+  Mỗi nút bấm tạo ra một LỚP riêng. Bấm vào lớp nào thì các công cụ màu chỉ chỉnh vùng của lớp đó.
+  Chủ thể: người và thứ họ cầm. Nền: mọi thứ phía sau.
+  Người: chọn riêng Da mặt, Toàn bộ da, Da người, Tóc, Quần áo, Phụ kiện.
+  Hàng biểu tượng bên dưới, từ trái qua:
+    Đũa AI: bấm vào vật trên hình (váy, bó hoa, bàn thờ...). Bấm thêm để mở rộng, Alt+bấm để bớt.
+    Cọ, Tẩy: tô thêm hoặc xoá bớt vùng của lớp đang chọn. Nét cọ đứng yên, không đi theo người.
+    Dải chuyển, Vòng tròn: kéo ngay trên hình.  Ống hút: chọn theo màu.  Con mắt: xem vùng đang chọn.
+  Danh sách lớp: ô vuông bật/tắt, số % là độ mạnh, bấm phải để nhân đôi, đổi thứ tự, bỏ lớp.
+  Nở / co mép, Mềm mép: sửa viền nếu bị lem.
+  AI tính lần lượt từng khung, góc phải trên hiện số khung còn lại. Vẫn chỉnh màu được trong lúc chờ.
+  Áp màu cho clip khác: Chủ thể, Nền, Da... tự tách lại theo clip mới. Vật chọn bằng Đũa AI thì phải bấm lại ở từng clip.
+  Bấm xuất khi AI chưa xong: app tự chờ tách xong rồi mới xuất.
+  Phải giữ thư mục AI nằm cạnh "Edit Studio BG.exe".
+
+BẢNG MÀU (tab Màu bên phải, có ở cả trang Dựng và trang Màu)
+  Màu: cân trắng, nhiệt độ, sắc thái, bão hoà. Sáng tối. Dải sáng: vùng sáng, vùng tối, trắng, đen.
+  Hàng nút trên cùng: chọn chỉnh toàn ảnh hay từng vùng AI.
+  Kéo núm để chỉnh, bấm đúp để về mặc định. Đũa = tự động, mũi tên vòng = đặt lại cả bảng.
+  Ống hút ở Cân trắng: bấm vào chỗ phải là trắng (váy, áo sơ mi).
+  Nhiệt độ 5500 = giữ như lúc quay, kéo phải ấm hơn, kéo trái mát hơn.
+  "Trước, sau" dưới hình (hoặc phím \): xem Trước | Sau, kéo vạch giữa hình.
+
+LÀN DA (trang Màu, tab Làn da bên phải)
+  Bấm một kiểu tự động: Tự nhiên, Cô dâu, Chú rể, Người lớn tuổi. Rồi kéo lại từng thanh cho vừa ý.
+  AI tự tìm khuôn mặt từng khung, chừa mắt, môi, chân mày. Lần đầu mỗi clip phải chờ AI chạy xong.
+  "Tay, cổ, vai": phần da ngoài mặt được làm theo bao nhiêu %.
+  Chỉ làm cho một người: cột trái bấm Đũa AI, bấm vào người đó, rồi chỉnh Làn da trên lớp vừa tạo.
+  Mặt quay nghiêng hẳn: vẫn làm da được, nhưng quầng mắt và khoé miệng không tác dụng.
+  Bật "Trước, sau" để so Trước | Sau.
+
+CHUYỂN ĐỘNG VÀ HOÀ TRỘN (trang Dựng, tab Thông số clip)
+  Đồng hồ: bật keyframe. Hình thoi: thêm/xoá keyframe. Hai mũi tên: nhảy keyframe. Mũi tên vòng: đặt lại.
+  Hoà trộn: đủ 27 kiểu như Premiere, rê chuột qua tên để xem thử ngay trên hình.
+
+BẬT TẮT RÃNH, NHIỀU RÃNH NHẬN CLIP
+  Bấm tên rãnh V1, A1...: sáng vàng là BẬT, tối là TẮT. Tắt A thì rãnh đó im hẳn, tắt V thì ẩn hình, cả lúc xem lẫn lúc xuất.
+  Tắt A1 rồi đưa video mới vào: chỉ lấy hình. Alt+bấm: chỉ bật rãnh đó.
+  Nút mũi tên cạnh ổ khoá: rãnh nhận clip. Chèn (,) và Ghi đè (.) đặt clip vào MỌI rãnh đang nhận. Nút ba vạch ngang cạnh giờ của timeline: thêm, bớt rãnh.
+  Kéo clip từ kho thả lên trên rãnh trên cùng: tự tạo rãnh mới.
+
+XUẤT RA PROJECT PREMIERE
+  Dựng xong: trang Xuất phim > "Xuất project Premiere...".
+  App tạo một thư mục gồm file quay gốc và file .prproj. Bấm đúp .prproj là Premiere mở timeline ra dựng tiếp.
+  Đi theo: điểm cắt, rãnh, vị trí, tỉ lệ, xoay, cắt mép, độ mờ, hoà trộn, keyframe, tốc độ, âm lượng, fade, hoà tan.
+  Không đi theo: màu kéo trong app, chữ, chống rung, hiệu ứng. Chạy ngược cần xem lại trong Premiere.
+  File ghi theo Premiere 26.2, bản cũ hơn không mở được. Khi đó Import file "Du phong - File Import.xml".
+
+KHOANH VÙNG BẰNG TAY
+  1. Trang Màu > Vùng chỉnh > dấu + cạnh chữ Lớp.
+  2. Khoanh vùng: thêm hình tròn, kéo ngay trên hình.
+     Và/hoặc Tách màu: bấm "Chọn màu trên hình" rồi bấm vào da, váy, lá...
+     Dùng cả hai thì chỉ phần giao nhau đổi màu.
+  3. "Làm nổi vùng" để xem đúng chỗ chưa.
+  4. Bám > "Bám cả cảnh" để vùng đi theo người.
+  5. Về Màu cơ bản, Đường cong, Lát màu... kéo màu như thường.
+  "+ Phần ngoài" (trong Sơ đồ nút): chỉnh mọi thứ ngoài vùng đó.
+  Kéo ngang ô số để đổi. Bấm đúp để về mặc định. Giữ Shift để đổi chậm.
+
+CHỐNG RUNG
+  Chọn clip > Thông số clip > Chống rung > "Mượt nhất (uốn theo từng vùng)". App phân tích ở nền, xong tự áp dụng.
+  Thấy người hay đường thẳng bị uốn: đổi sang "Vị trí, xoay, tỉ lệ".
+  Độ mượt 25 hợp với đa số cảnh. Cảnh rung mạnh: tăng "Phóng tối đa" lên 30 để app có thêm chỗ bù rung.
+  "Đứng yên như chân máy": cho cảnh định quay đứng yên.
+  Bấm xuất khi chưa phân tích xong: app tự chờ rồi mới xuất.
+
+CÀI ĐẶT GIAO DIỆN (nút bánh răng ở thanh trên, hoặc F1)
+  Dời bảng: nắm tên tab hoặc 6 chấm ở góc bảng, kéo tới chỗ mới. Ô sáng cho biết bảng sẽ nằm ở đâu.
+  Đổi cỡ bảng: kéo vạch giữa hai bảng. Bấm đúp vào vạch: về cỡ cũ.
+  Thả vào giữa bảng khác: gộp thành tab. Bấm Esc khi đang kéo: thôi. Bấm phải vào tên tab: ẩn bảng.
+  Nút cạnh bánh răng: hiện, ẩn bảng, chọn cách xếp có sẵn, lưu 3 cách xếp của bạn, khoá bảng.
+  Màu sắc: 8 bộ màu có sẵn, hoặc tự chọn màu nhấn, nền bảng, thanh trên, thanh công cụ, timeline, chữ, clip.
+  Ngôn ngữ: Tiếng Việt hoặc English, đổi ngay.
+  Phím tắt: bấm vào ô phím rồi gõ phím mới. Trùng phím thì app hỏi trước khi lấy. Bấm phải vào ô: xoá phím.
+
+NƠI LƯU
+  Dự án, bản tự lưu, nhật ký lỗi: thư mục "Edit Studio BG" trong thư mục người dùng của Windows
+  (mở nhanh: ba gạch > Trợ giúp > Mở thư mục dữ liệu)
+  Bản nhẹ: thư mục Cache trong đó. Xoá được, app tự tạo lại. Đổi ổ ở menu Sửa.
+  App không bao giờ sửa file quay gốc.
+
+CHƯA CÓ TRONG BẢN NÀY
+  Multicam, khử nhiễu theo thời gian, làm chậm bằng optical flow,
+  Camera RAW, Color Match, nút màu song song, ghép nhiều timeline vào nhau,
+  EQ/lọc ồn cho tiếng, tự nhận giọng nói thành phụ đề, plugin của hãng khác.
+
+MỚI Ở BẢN 1.3
+  Bản tự lưu (ba gạch > Tệp > Bản tự lưu): gom theo từng phim, phim đang mở nằm trên cùng, mới nhất trước.
+    Chỉ lưu khi có sửa. Giữ 20 bản mới nhất, thêm 1 bản mỗi giờ trong 2 ngày và 1 bản mỗi ngày trong 30 ngày.
+  Clip điện thoại có số hình thay đổi: hình và tiếng khớp nhau. Clip đã nhập ở bản cũ thì bỏ ra và nhập lại.
+  Clip chép thiếu hoặc hỏng: hiện chữ đỏ "FILE HỎNG" trong Kho.
+  Mất file gốc: màn hình phim báo rõ, chuyển sang Bản nhẹ là dựng tiếp được.
+  Ảnh có hình thu nhỏ, video quay dọc hiện đúng chiều.
+  Chuyển cảnh kiểu chuyển động: nhoè nhẹ hơn, mịn, không còn vân ở 4K.
+  Mức YouTube 1080p tăng lên 16 Mbps (24 Mbps cho 50/60 fps). Mức Nhẹ chỉ để gửi xem nhanh.
+  Dùng bàn rê: vuốt ngang để trượt timeline.
+
+MỚI Ở BẢN 1.4
+  Chuột phải vào khoảng trống > "Đóng khoảng trống này": hình dồn lại, nhạc chạy bên dưới đứng yên, tiếng gắn với hình đi theo hình.
+  "Đóng mọi khoảng trống trên rãnh này": dồn hết các khoảng trống của rãnh một lần, Ctrl+Z một lần là trả lại.
+  Xoá dồn, cắt dồn (Q, W), nhấc và trích đoạn (; và '): không cắt vào bài nhạc nữa.
+  Chèn clip vào giữa phim: bài nhạc không bị cắt đôi.
+  Kéo clip có tiếng lên V2: tiếng tự sang rãnh trống, không ghi đè lên nhạc. Rãnh đang khoá không bị ghi vào.
+  Phím Q, W, Ctrl+K cắt clip dưới con trỏ kể cả khi đang chọn clip khác.
+  Công cụ kéo tốc độ (R) dừng ở mép clip bên cạnh, không ăn vào clip đó.
+
+MỚI Ở BẢN 1.5
+  NHIỀU PHIM CÙNG LÚC: bấm dấu + cạnh tên phim ở thanh trên để mở thêm phim khác thành tab.
+  CHÉP TIMELINE GIỮA HAI PHIM: Ctrl+A, Ctrl+C ở phim này, qua tab kia bấm Ctrl+V.
+    Video, nhạc, LUT tự vào kho và nối đúng file gốc. Bản nhẹ, sóng âm, chống rung đã có thì dùng lại.
+    Vạch phát đang có cảnh: phần dán nối vào cuối phim, không đè. Muốn chèn vào giữa: Ctrl+Shift+V.
+    Dán trong cùng một phim mà chỗ đó đã có clip: phần dán lên rãnh trống phía trên.
+    Hai phim khác cỡ hình hoặc số khung hình: app hỏi giữ khung nào. Ctrl+Z một lần là bỏ cả lần dán.
+  LAYER ĐEN: Hiệu ứng > Hay dùng > Layer đen. Bấm, hoặc kéo xuống timeline.
+    Trên màn hình xem: kéo mép để đổi kích thước, kéo giữa để dời, tự bắt dính mép và giữa hình (giữ Alt: thôi bắt dính).
+    Thông số clip: đồng hồ bật keyframe cho vị trí, kích thước ngang, dọc, xoay, cắt bốn mép, độ mờ.
+    "Nhịp các keyframe": đều, mềm, chậm rồi nhanh, nhanh rồi chậm, chạy nhanh hơn, chậm hơn.
+    "Lưu clip đang chọn thành mẫu": mẫu của bạn nằm ngay trong Hay dùng. Bấm phải để đổi tên hoặc bỏ.
+  NGANG SẮC, NGANG PHÓNG: hai mảng đen đặc, mép thẳng. Bảng bên phải chọn "Mở hết màn hình" hoặc "Còn viền đen".
+  CHỮ: có sẵn Cormorant Garamond, Playfair Display, Great Vibes. Danh sách phông hiện đúng kiểu chữ, có tìm và đánh dấu sao.
+    Dùng được cả phông .otf. Có thêm "Giãn chữ" và màu riêng cho dấu + và &.
+  TÊN DÂU RỂ: Hiệu ứng > Hay dùng > Lễ Tân Hôn, Lễ Vu Quy. Điền hai tên và ngày, app đặt ba dòng chữ để sửa riêng.
+    Vệt sáng và tiếng: bấm "Chọn thư mục mẫu" rồi chỉ tới thư mục có hai mục Lễ Tân Hôn, Lễ Vu Quy (video .mp4, tiếng .mp3).
+  BẢN NHẸ (gộp từ bản 1.4.1): đổi chỗ lưu bản nhẹ vẫn dùng lại các bản đã tạo. Nhạc được đọc trước, không chờ bản nhẹ của video.
+
+MỚI Ở BẢN 1.6
+  KHUNG ĐEN: Hiệu ứng > Hay dùng > Khung đen. Một lớp phủ hết phim, đen cả trên và dưới.
+    Kéo một mép trên hình thì hai bên chạy đều nhau. Thông số clip có sẵn khổ 2.35, 2, 1.85... hoặc tự gõ tỷ lệ. Keyframe được.
+  TỶ LỆ: nút "Tỷ lệ" dưới màn hình xem. "Cỡ phim" đổi khung của cả phim, "Khung đen" chỉ phủ viền, cỡ phim giữ nguyên.
+  NHÓM: chọn nhiều clip, Ctrl+G. Bấm một clip là chọn cả nhóm. Giữ Alt để chọn riêng. Ctrl+Shift+G: bỏ nhóm.
+  PHÍM MỚI: Ctrl+R bảng tốc độ, Shift+B tốc độ uốn cong, Ctrl+. và Ctrl+, chỉnh 0.1 dB, Shift+X chọn đoạn theo clip, Alt+X bỏ chọn.
+    Bấm phải vào clip: Thay thế clip, Xuất các clip đã chọn. Đổi phím ở bánh răng > Phím tắt.
+  BẢN NHẸ: bấm vào chữ "Bản nhẹ 4/259" để tạm dừng, làm tiếp, hoặc chỉ tạo cho clip đang nằm trên timeline.
+
+MỚI Ở BẢN 1.7
+  TỰ ĐỘNG CẬP NHẬT: app tự hỏi bản mới lúc mở và mỗi 6 giờ, tự tải ngầm, vẫn dựng phim bình thường.
+    Tải xong có nút vàng "Cập nhật" ở góc trên. Bấm để lên bản mới ngay, hoặc cứ làm tiếp, tắt app là bản mới tự thay vào.
+    Phim, key và cài đặt giữ nguyên. Màn hình đầu có mục "Cập nhật", "Kiểm tra bản mới". Trong lúc dựng thì vào menu Trợ giúp: "Kiểm tra bản mới", "Tự động cập nhật" (tắt được), "Quay về bản" cũ.
+    Bản mới mở lỗi ba lần liền thì app tự trở lại bản cũ. Không có mạng thì app vẫn dùng bình thường.
+    Nên để thư mục app ở chỗ ghi được, ví dụ ổ D hoặc Desktop. Để trong Program Files thì mỗi lần cập nhật phải bấm nút và đồng ý với Windows.
