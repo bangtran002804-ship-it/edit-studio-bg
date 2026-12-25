@@ -1,0 +1,26 @@
+Edit Studio BG dùng các thư viện sau:
+- FFmpeg 7.1 (avcodec, avformat, avutil, swscale, swresample): LGPL 2.1 trở lên, liên kết động bằng file .dll.
+  Không bật thành phần GPL. Mã nguồn: https://github.com/FFmpeg/FFmpeg (nhánh n7.1). Lệnh cấu hình:
+  --enable-shared --disable-static --disable-programs --disable-avdevice --disable-avfilter --disable-network --enable-d3d11va --enable-nvenc --enable-amf --enable-mediafoundation (biên dịch bằng mingw-w64).
+  Người dùng có quyền thay các file .dll này bằng bản khác tương thích.
+- Dear ImGui: MIT. Copyright (c) 2014-2026 Omar Cornut
+- nlohmann/json: MIT. Copyright (c) 2013-2023 Niels Lohmann
+- NVIDIA nv-codec-headers: MIT. AMD AMF headers: MIT.
+- ONNX Runtime 1.24.4: MIT. Copyright (c) Microsoft Corporation
+- DirectML.dll: Microsoft, điều khoản phân phối kèm theo gói ONNX Runtime DirectML / DirectML redistributable.
+- Mô hình tách người U2-Net (human segmentation): Apache 2.0. Xuebin Qin và cộng sự
+- Mô hình bộ phận người MediaPipe Selfie Multiclass: Apache 2.0. Google
+- Mô hình tìm mặt và 478 điểm khuôn mặt MediaPipe Face Landmarker: Apache 2.0. Google (bản ONNX: huggingface t9749)
+- Mô hình chọn vật SAM 2.1 (Hiera Tiny): Apache 2.0. Meta
+  Các mô hình đã được đổi sang định dạng ONNX và rút gọn 16-bit. Toàn văn Apache 2.0: https://www.apache.org/licenses/LICENSE-2.0
+- Mô hình hiểu nội dung hình OpenCLIP ViT-B/32 (LAION-400M): MIT. Copyright (c) 2012-2021 Gabriel Ilharco, Mitchell Wortsman và cộng sự (rút gọn 8-bit)
+- Mô hình tìm mặt YuNet: MIT. Copyright (c) 2020 Shiqi Yu. Mô hình nhận mặt SFace: Apache 2.0. (OpenCV Zoo)
+- Phông Inter: SIL Open Font License 1.1. Copyright 2020 The Inter Project Authors (github.com/rsms/inter)
+- FreeType 2.13.3: giấy phép FreeType (FTL). Portions of this software are copyright The FreeType Project (www.freetype.org). All rights reserved.
+- HarfBuzz 10.4.0: MIT kiểu cũ ("Old MIT"). Copyright (c) Google, Red Hat và các tác giả HarfBuzz.
+- Phông Cormorant Garamond, Playfair Display, Great Vibes: SIL Open Font License 1.1, toàn văn trong thư mục "Giay phep phong chu".
+- Biểu tượng Lucide: ISC. Copyright (c) Lucide Contributors (lucide.dev)
+- ed25519 của Orson Peters: zlib
+- libwinpthread (mingw-w64): MIT/BSD.
+
+Adobe, Premiere Pro là nhãn hiệu của Adobe. Edit Studio BG không thuộc Adobe và không được Adobe bảo trợ.

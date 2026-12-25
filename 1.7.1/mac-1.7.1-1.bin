@@ -1,0 +1,2918 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>files</key>
+	<dict>
+		<key>Resources/AI/bophan.001</key>
+		<data>
+		VFNDc21wMUnpqfbHnYAhaXQLCb0=
+		</data>
+		<key>Resources/AI/canh.001</key>
+		<data>
+		CTj8PjhgaM5nZJA2zoAPeDQuyeA=
+		</data>
+		<key>Resources/AI/canh.002</key>
+		<data>
+		i6CXPeEAcpNiv0WHDvQHEUPbdcw=
+		</data>
+		<key>Resources/AI/canh.003</key>
+		<data>
+		luJXZdXpCQkhA0Yt10sRk3WPsCk=
+		</data>
+		<key>Resources/AI/canh.004</key>
+		<data>
+		0l2B48vetgw1Jsa7TR6Luur4Xxc=
+		</data>
+		<key>Resources/AI/mat_ai.001</key>
+		<data>
+		v6YNVJggMyOoELbKkE7XPHiTNbQ=
+		</data>
+		<key>Resources/AI/mat_ai.002</key>
+		<data>
+		9MMhUosRm/cSIvOjge5xPqlBpng=
+		</data>
+		<key>Resources/AI/mat_diem.001</key>
+		<data>
+		QcQjS8CpjPZBlVjwM/5iA5JJ1f0=
+		</data>
+		<key>Resources/AI/mat_tim.001</key>
+		<data>
+		7U5JnJ6R5QY9J1R2Sovl9N3x+xA=
+		</data>
+		<key>Resources/AI/mat_yn.001</key>
+		<data>
+		rL5LWXat5gxLhmow0HINcVici7w=
+		</data>
+		<key>Resources/AI/nguoi.001</key>
+		<data>
+		FbZwMxS65LsqWMeLDVR7aNT+83w=
+		</data>
+		<key>Resources/AI/nguoi.002</key>
+		<data>
+		9Vv8amNEfKrSD2VYezBpqe+uQtU=
+		</data>
+		<key>Resources/AI/nguoi.003</key>
+		<data>
+		yj5cDx+O/F2nI8MZo+nELBxRXjU=
+		</data>
+		<key>Resources/AI/nguoi.004</key>
+		<data>
+		oTvEU98mDlpyhUa9qOcLd+a5yHI=
+		</data>
+		<key>Resources/AI/vat_d.001</key>
+		<data>
+		lH9t9771LF84GArfh9DEYhPPjjw=
+		</data>
+		<key>Resources/AI/vat_e.001</key>
+		<data>
+		ry4+mX1hQvx+UwFsLopgJavoG3s=
+		</data>
+		<key>Resources/AI/vat_e.002</key>
+		<data>
+		mwi7mxoVQBn2Ok3SBVGjlDVSB1U=
+		</data>
+		<key>Resources/AI/vat_e.003</key>
+		<data>
+		koocNz97mg1h7zLL/qvdDdMn1dw=
+		</data>
+		<key>Resources/GIAY PHEP MAC.txt</key>
+		<data>
+		1qbnLnILELej7Gh9aw+TTaC67iQ=
+		</data>
+		<key>Resources/Giay phep phong chu/Cormorant Garamond - OFL.txt</key>
+		<data>
+		etZdRhTXq1wALr8lTxjbVpea6Fw=
+		</data>
+		<key>Resources/Giay phep phong chu/Great Vibes - OFL.txt</key>
+		<data>
+		4C32FfjDemx/cIk2r1aVf0nc7DU=
+		</data>
+		<key>Resources/Giay phep phong chu/Playfair Display - OFL.txt</key>
+		<data>
+		6Zc3XiJmjERBNXZPY92udPxheYU=
+		</data>
+		<key>Resources/Giay phep thu vien/aom/LICENSE</key>
+		<data>
+		wzjBBZZTvmKDxAfNZzFHYStp7tc=
+		</data>
+		<key>Resources/Giay phep thu vien/bzip2/LICENSE</key>
+		<data>
+		3fFXvFXtbeyVQeSveWKU1mbNCSY=
+		</data>
+		<key>Resources/Giay phep thu vien/cairo/COPYING</key>
+		<data>
+		0Sk2FRCyy7+DoMLT3AOBt22HrJo=
+		</data>
+		<key>Resources/Giay phep thu vien/cairo/COPYING-LGPL-2.1</key>
+		<data>
+		gIi0Q3XvBSAsD8pOnoLUdZFWNgk=
+		</data>
+		<key>Resources/Giay phep thu vien/cairo/COPYING-MPL-1.1</key>
+		<data>
+		q6jXbQr2fVfaPDwyHKpZ89JCOGs=
+		</data>
+		<key>Resources/Giay phep thu vien/dbus/AFL-2.1.txt</key>
+		<data>
+		/Rk0aqFC1oA/gVmjC8fYx+p3SIk=
+		</data>
+		<key>Resources/Giay phep thu vien/dbus/COPYING</key>
+		<data>
+		qvX+QPGy+bHvXtTUepavytDxyEE=
+		</data>
+		<key>Resources/Giay phep thu vien/dbus/GPL-2.0-or-later.txt</key>
+		<data>
+		PLNM/HLodlRoPyiUKZrfkS0UsoQ=
+		</data>
+		<key>Resources/Giay phep thu vien/ffmpeg/COPYING.LGPLv2.1</key>
+		<data>
+		HxFfIhAryRqKEhCRm3wRbjcsrSU=
+		</data>
+		<key>Resources/Giay phep thu vien/ffmpeg/COPYING.LGPLv3</key>
+		<data>
+		9F7hx2VkaBO0QspY3nLiCmSn3bo=
+		</data>
+		<key>Resources/Giay phep thu vien/fontconfig/COPYING</key>
+		<data>
+		a2PLKPy2mj7Hth+ngnIogDplm8A=
+		</data>
+		<key>Resources/Giay phep thu vien/freetype/FTL.TXT</key>
+		<data>
+		482yDamJepfotUk1YMDNvvW9ErA=
+		</data>
+		<key>Resources/Giay phep thu vien/freetype/GPLv2.TXT</key>
+		<data>
+		2scSfIJ0njEHtTUwKJ4c1UiGCGg=
+		</data>
+		<key>Resources/Giay phep thu vien/fribidi/COPYING</key>
+		<data>
+		cU9EoEt4B/QgfmRdV6pzJA5+XWk=
+		</data>
+		<key>Resources/Giay phep thu vien/gdk-pixbuf/COPYING</key>
+		<data>
+		Aaa0v3msqbVWgiYBGGr6uG6MT78=
+		</data>
+		<key>Resources/Giay phep thu vien/glslang/LICENSE.txt</key>
+		<data>
+		/tyc/ca9jIkAYYjQ+Y3WlDW4ebA=
+		</data>
+		<key>Resources/Giay phep thu vien/gmp/COPYING.LESSERv3</key>
+		<data>
+		59Vj9Sv1KV5tuh1nrCPp9qFg+rk=
+		</data>
+		<key>Resources/Giay phep thu vien/graphite2/COPYING</key>
+		<data>
+		B5A/yMGK0/+p8woow6OUfveIgpY=
+		</data>
+		<key>Resources/Giay phep thu vien/icu/LICENSE</key>
+		<data>
+		O0CnAPNqpXTjFgJetYhSu4KLwlc=
+		</data>
+		<key>Resources/Giay phep thu vien/lame/COPYING</key>
+		<data>
+		0fyixxcDNvwha6xrz3aFQNxQo90=
+		</data>
+		<key>Resources/Giay phep thu vien/lcms2/LICENSE</key>
+		<data>
+		agm2sajOcdi7grGceORVbX9h+sI=
+		</data>
+		<key>Resources/Giay phep thu vien/lerc/LICENSE</key>
+		<data>
+		MDW1GRaTkNGqo6QyZ96q5c3/ips=
+		</data>
+		<key>Resources/Giay phep thu vien/libabseil/LICENSE</key>
+		<data>
+		d8pt27QuHBxYmgh08K0ot9pMzLs=
+		</data>
+		<key>Resources/Giay phep thu vien/libass/COPYING</key>
+		<data>
+		e3FXGKCOHaZd51+DiCtWLhuXuQQ=
+		</data>
+		<key>Resources/Giay phep thu vien/libbrotlicommon/LICENSE</key>
+		<data>
+		wEWBOmxRTy0w1goHxqrzYDhQ5gg=
+		</data>
+		<key>Resources/Giay phep thu vien/libbrotlidec/LICENSE</key>
+		<data>
+		wEWBOmxRTy0w1goHxqrzYDhQ5gg=
+		</data>
+		<key>Resources/Giay phep thu vien/libbrotlienc/LICENSE</key>
+		<data>
+		wEWBOmxRTy0w1goHxqrzYDhQ5gg=
+		</data>
+		<key>Resources/Giay phep thu vien/libcoremltools/LICENSE.txt</key>
+		<data>
+		iNqcvs9/4OAEA158TvsAZ9SXHMU=
+		</data>
+		<key>Resources/Giay phep thu vien/libcxx/LICENSE.TXT</key>
+		<data>
+		e3WlRxr4s9SeYN8KXXL5XqghQjE=
+		</data>
+		<key>Resources/Giay phep thu vien/libdav1d7/COPYING</key>
+		<data>
+		1BXiYkiw5ZLrdMBq0NhyhLO8xnk=
+		</data>
+		<key>Resources/Giay phep thu vien/libdeflate/COPYING</key>
+		<data>
+		8Oyw5qywS23pwu4I0SXN2iiEr/0=
+		</data>
+		<key>Resources/Giay phep thu vien/libdovi/LICENSE</key>
+		<data>
+		wtyYE2sktF/GG2EV+xHnf311bwg=
+		</data>
+		<key>Resources/Giay phep thu vien/libdovi/THIRDPARTY_libdovi.yml</key>
+		<data>
+		ByGhDuRagLev4FaB9iOpLkFr7hM=
+		</data>
+		<key>Resources/Giay phep thu vien/libexpat/COPYING</key>
+		<data>
+		8bESbtfajyBoMC56aSsGAOb5Swc=
+		</data>
+		<key>Resources/Giay phep thu vien/libffi/LICENSE</key>
+		<data>
+		gpH6bKrXHP/4yufULTtczBjvm+w=
+		</data>
+		<key>Resources/Giay phep thu vien/libfreetype/FTL.TXT</key>
+		<data>
+		482yDamJepfotUk1YMDNvvW9ErA=
+		</data>
+		<key>Resources/Giay phep thu vien/libfreetype/GPLv2.TXT</key>
+		<data>
+		2scSfIJ0njEHtTUwKJ4c1UiGCGg=
+		</data>
+		<key>Resources/Giay phep thu vien/libfreetype6/FTL.TXT</key>
+		<data>
+		482yDamJepfotUk1YMDNvvW9ErA=
+		</data>
+		<key>Resources/Giay phep thu vien/libfreetype6/GPLv2.TXT</key>
+		<data>
+		2scSfIJ0njEHtTUwKJ4c1UiGCGg=
+		</data>
+		<key>Resources/Giay phep thu vien/libglib/LGPL-2.1-or-later.txt</key>
+		<data>
+		+gXlgyDLfGR4ayY5b0uZJXmmKLw=
+		</data>
+		<key>Resources/Giay phep thu vien/libharfbuzz-devel/COPYING</key>
+		<data>
+		Y+r8aA5Q4p8et9hPtt9SM8JGQ9o=
+		</data>
+		<key>Resources/Giay phep thu vien/libharfbuzz/COPYING</key>
+		<data>
+		Y+r8aA5Q4p8et9hPtt9SM8JGQ9o=
+		</data>
+		<key>Resources/Giay phep thu vien/libhwloc/COPYING</key>
+		<data>
+		hDquvJWYnS4zaP5bDexSBGdyCBc=
+		</data>
+		<key>Resources/Giay phep thu vien/libhwy/LICENSE</key>
+		<data>
+		FQMxnip5oBNS910cSEyynXyrGyA=
+		</data>
+		<key>Resources/Giay phep thu vien/libiconv/COPYING.LIB</key>
+		<data>
+		cU9EoEt4B/QgfmRdV6pzJA5+XWk=
+		</data>
+		<key>Resources/Giay phep thu vien/libintl/COPYING</key>
+		<data>
+		DdQy7fq5AiPyLknALiEk+H1vClY=
+		</data>
+		<key>Resources/Giay phep thu vien/libjpeg-turbo/LICENSE.md</key>
+		<data>
+		7FK172Mle5kbA8FzPSwa9Mkcrbw=
+		</data>
+		<key>Resources/Giay phep thu vien/libjpeg-turbo/README.ijg</key>
+		<data>
+		qNwvi7Q46iSruTziB7hCq5jS3Ag=
+		</data>
+		<key>Resources/Giay phep thu vien/libjxl/LICENSE</key>
+		<data>
+		tINWhQnPa5eml8zvzV2d8pzfTx8=
+		</data>
+		<key>Resources/Giay phep thu vien/liblzma/COPYING</key>
+		<data>
+		9UCCviWRbXAU5iBRBe3wsvH2BXI=
+		</data>
+		<key>Resources/Giay phep thu vien/liblzma/COPYING.0BSD</key>
+		<data>
+		WJQL+QSfhU6ixRdwtaqA07EGd8c=
+		</data>
+		<key>Resources/Giay phep thu vien/libogg/COPYING</key>
+		<data>
+		vCUmMYBc8DcEj2T+9WL5jCoL3J4=
+		</data>
+		<key>Resources/Giay phep thu vien/libopenvino-arm-cpu-plugin/LICENSE</key>
+		<data>
+		ffBZWXCZu33PJdKprt+vRGX3LY0=
+		</data>
+		<key>Resources/Giay phep thu vien/libopenvino-arm-cpu-plugin/onednn_third-party-programs.txt</key>
+		<data>
+		uoLIiY462SzhCO3t2sty7mRAXoM=
+		</data>
+		<key>Resources/Giay phep thu vien/libopenvino-arm-cpu-plugin/runtime-third-party-programs.txt</key>
+		<data>
+		ZbmBQ4aTgazAv/Ss2uN/iKlnUl0=
+		</data>
+		<key>Resources/Giay phep thu vien/libopenvino-arm-cpu-plugin/third-party-programs.txt</key>
+		<data>
+		1p7uXPdWPyKZlzXE2KyXDnpXnqI=
+		</data>
+		<key>Resources/Giay phep thu vien/libopenvino-auto-batch-plugin/LICENSE</key>
+		<data>
+		ffBZWXCZu33PJdKprt+vRGX3LY0=
+		</data>
+		<key>Resources/Giay phep thu vien/libopenvino-auto-batch-plugin/onednn_third-party-programs.txt</key>
+		<data>
+		uoLIiY462SzhCO3t2sty7mRAXoM=
+		</data>
+		<key>Resources/Giay phep thu vien/libopenvino-auto-batch-plugin/runtime-third-party-programs.txt</key>
+		<data>
+		ZbmBQ4aTgazAv/Ss2uN/iKlnUl0=
+		</data>
+		<key>Resources/Giay phep thu vien/libopenvino-auto-batch-plugin/third-party-programs.txt</key>
+		<data>
+		1p7uXPdWPyKZlzXE2KyXDnpXnqI=
+		</data>
+		<key>Resources/Giay phep thu vien/libopenvino-auto-plugin/LICENSE</key>
+		<data>
+		ffBZWXCZu33PJdKprt+vRGX3LY0=
+		</data>
+		<key>Resources/Giay phep thu vien/libopenvino-auto-plugin/onednn_third-party-programs.txt</key>
+		<data>
+		uoLIiY462SzhCO3t2sty7mRAXoM=
+		</data>
+		<key>Resources/Giay phep thu vien/libopenvino-auto-plugin/runtime-third-party-programs.txt</key>
+		<data>
+		ZbmBQ4aTgazAv/Ss2uN/iKlnUl0=
+		</data>
+		<key>Resources/Giay phep thu vien/libopenvino-auto-plugin/third-party-programs.txt</key>
+		<data>
+		1p7uXPdWPyKZlzXE2KyXDnpXnqI=
+		</data>
+		<key>Resources/Giay phep thu vien/libopenvino-gguf-frontend/LICENSE</key>
+		<data>
+		ffBZWXCZu33PJdKprt+vRGX3LY0=
+		</data>
+		<key>Resources/Giay phep thu vien/libopenvino-gguf-frontend/onednn_third-party-programs.txt</key>
+		<data>
+		uoLIiY462SzhCO3t2sty7mRAXoM=
+		</data>
+		<key>Resources/Giay phep thu vien/libopenvino-gguf-frontend/runtime-third-party-programs.txt</key>
+		<data>
+		ZbmBQ4aTgazAv/Ss2uN/iKlnUl0=
+		</data>
+		<key>Resources/Giay phep thu vien/libopenvino-gguf-frontend/third-party-programs.txt</key>
+		<data>
+		1p7uXPdWPyKZlzXE2KyXDnpXnqI=
+		</data>
+		<key>Resources/Giay phep thu vien/libopenvino-hetero-plugin/LICENSE</key>
+		<data>
+		ffBZWXCZu33PJdKprt+vRGX3LY0=
+		</data>
+		<key>Resources/Giay phep thu vien/libopenvino-hetero-plugin/onednn_third-party-programs.txt</key>
+		<data>
+		uoLIiY462SzhCO3t2sty7mRAXoM=
+		</data>
+		<key>Resources/Giay phep thu vien/libopenvino-hetero-plugin/runtime-third-party-programs.txt</key>
+		<data>
+		ZbmBQ4aTgazAv/Ss2uN/iKlnUl0=
+		</data>
+		<key>Resources/Giay phep thu vien/libopenvino-hetero-plugin/third-party-programs.txt</key>
+		<data>
+		1p7uXPdWPyKZlzXE2KyXDnpXnqI=
+		</data>
+		<key>Resources/Giay phep thu vien/libopenvino-ir-frontend/LICENSE</key>
+		<data>
+		ffBZWXCZu33PJdKprt+vRGX3LY0=
+		</data>
+		<key>Resources/Giay phep thu vien/libopenvino-ir-frontend/onednn_third-party-programs.txt</key>
+		<data>
+		uoLIiY462SzhCO3t2sty7mRAXoM=
+		</data>
+		<key>Resources/Giay phep thu vien/libopenvino-ir-frontend/runtime-third-party-programs.txt</key>
+		<data>
+		ZbmBQ4aTgazAv/Ss2uN/iKlnUl0=
+		</data>
+		<key>Resources/Giay phep thu vien/libopenvino-ir-frontend/third-party-programs.txt</key>
+		<data>
+		1p7uXPdWPyKZlzXE2KyXDnpXnqI=
+		</data>
+		<key>Resources/Giay phep thu vien/libopenvino-onnx-frontend/LICENSE</key>
+		<data>
+		ffBZWXCZu33PJdKprt+vRGX3LY0=
+		</data>
+		<key>Resources/Giay phep thu vien/libopenvino-onnx-frontend/onednn_third-party-programs.txt</key>
+		<data>
+		uoLIiY462SzhCO3t2sty7mRAXoM=
+		</data>
+		<key>Resources/Giay phep thu vien/libopenvino-onnx-frontend/runtime-third-party-programs.txt</key>
+		<data>
+		ZbmBQ4aTgazAv/Ss2uN/iKlnUl0=
+		</data>
+		<key>Resources/Giay phep thu vien/libopenvino-onnx-frontend/third-party-programs.txt</key>
+		<data>
+		1p7uXPdWPyKZlzXE2KyXDnpXnqI=
+		</data>
+		<key>Resources/Giay phep thu vien/libopenvino-paddle-frontend/LICENSE</key>
+		<data>
+		ffBZWXCZu33PJdKprt+vRGX3LY0=
+		</data>
+		<key>Resources/Giay phep thu vien/libopenvino-paddle-frontend/onednn_third-party-programs.txt</key>
+		<data>
+		uoLIiY462SzhCO3t2sty7mRAXoM=
+		</data>
+		<key>Resources/Giay phep thu vien/libopenvino-paddle-frontend/runtime-third-party-programs.txt</key>
+		<data>
+		ZbmBQ4aTgazAv/Ss2uN/iKlnUl0=
+		</data>
+		<key>Resources/Giay phep thu vien/libopenvino-paddle-frontend/third-party-programs.txt</key>
+		<data>
+		1p7uXPdWPyKZlzXE2KyXDnpXnqI=
+		</data>
+		<key>Resources/Giay phep thu vien/libopenvino-pytorch-frontend/LICENSE</key>
+		<data>
+		ffBZWXCZu33PJdKprt+vRGX3LY0=
+		</data>
+		<key>Resources/Giay phep thu vien/libopenvino-pytorch-frontend/onednn_third-party-programs.txt</key>
+		<data>
+		uoLIiY462SzhCO3t2sty7mRAXoM=
+		</data>
+		<key>Resources/Giay phep thu vien/libopenvino-pytorch-frontend/runtime-third-party-programs.txt</key>
+		<data>
+		ZbmBQ4aTgazAv/Ss2uN/iKlnUl0=
+		</data>
+		<key>Resources/Giay phep thu vien/libopenvino-pytorch-frontend/third-party-programs.txt</key>
+		<data>
+		1p7uXPdWPyKZlzXE2KyXDnpXnqI=
+		</data>
+		<key>Resources/Giay phep thu vien/libopenvino-tensorflow-frontend/LICENSE</key>
+		<data>
+		ffBZWXCZu33PJdKprt+vRGX3LY0=
+		</data>
+		<key>Resources/Giay phep thu vien/libopenvino-tensorflow-frontend/onednn_third-party-programs.txt</key>
+		<data>
+		uoLIiY462SzhCO3t2sty7mRAXoM=
+		</data>
+		<key>Resources/Giay phep thu vien/libopenvino-tensorflow-frontend/runtime-third-party-programs.txt</key>
+		<data>
+		ZbmBQ4aTgazAv/Ss2uN/iKlnUl0=
+		</data>
+		<key>Resources/Giay phep thu vien/libopenvino-tensorflow-frontend/third-party-programs.txt</key>
+		<data>
+		1p7uXPdWPyKZlzXE2KyXDnpXnqI=
+		</data>
+		<key>Resources/Giay phep thu vien/libopenvino-tensorflow-lite-frontend/LICENSE</key>
+		<data>
+		ffBZWXCZu33PJdKprt+vRGX3LY0=
+		</data>
+		<key>Resources/Giay phep thu vien/libopenvino-tensorflow-lite-frontend/onednn_third-party-programs.txt</key>
+		<data>
+		uoLIiY462SzhCO3t2sty7mRAXoM=
+		</data>
+		<key>Resources/Giay phep thu vien/libopenvino-tensorflow-lite-frontend/runtime-third-party-programs.txt</key>
+		<data>
+		ZbmBQ4aTgazAv/Ss2uN/iKlnUl0=
+		</data>
+		<key>Resources/Giay phep thu vien/libopenvino-tensorflow-lite-frontend/third-party-programs.txt</key>
+		<data>
+		1p7uXPdWPyKZlzXE2KyXDnpXnqI=
+		</data>
+		<key>Resources/Giay phep thu vien/libopenvino/LICENSE</key>
+		<data>
+		ffBZWXCZu33PJdKprt+vRGX3LY0=
+		</data>
+		<key>Resources/Giay phep thu vien/libopenvino/onednn_third-party-programs.txt</key>
+		<data>
+		uoLIiY462SzhCO3t2sty7mRAXoM=
+		</data>
+		<key>Resources/Giay phep thu vien/libopenvino/runtime-third-party-programs.txt</key>
+		<data>
+		ZbmBQ4aTgazAv/Ss2uN/iKlnUl0=
+		</data>
+		<key>Resources/Giay phep thu vien/libopenvino/third-party-programs.txt</key>
+		<data>
+		1p7uXPdWPyKZlzXE2KyXDnpXnqI=
+		</data>
+		<key>Resources/Giay phep thu vien/libopus/COPYING</key>
+		<data>
+		QBKeIsF4fufXjw9DXedZUQfYIvs=
+		</data>
+		<key>Resources/Giay phep thu vien/libpango-devel/COPYING</key>
+		<data>
+		v1C6wk5+wyXbsJxrbE3MiKfXno8=
+		</data>
+		<key>Resources/Giay phep thu vien/libpango/COPYING</key>
+		<data>
+		v1C6wk5+wyXbsJxrbE3MiKfXno8=
+		</data>
+		<key>Resources/Giay phep thu vien/libplacebo/LICENSE</key>
+		<data>
+		f6tM1Ot/SZ1g/hg2B/BGSErNbi0=
+		</data>
+		<key>Resources/Giay phep thu vien/libpng/LICENSE</key>
+		<data>
+		P8Hl2IKm94Cn7jVBjpw8bYoxMQk=
+		</data>
+		<key>Resources/Giay phep thu vien/libprotobuf/LICENSE</key>
+		<data>
+		G1oU0G3XhOiNrcXGg0S+LcE4dbY=
+		</data>
+		<key>Resources/Giay phep thu vien/libre2-11/LICENSE</key>
+		<data>
+		4xAHbuT2UhkAO/riQnZG4CNsUUE=
+		</data>
+		<key>Resources/Giay phep thu vien/librsvg/COPYING.LIB</key>
+		<data>
+		Aaa0v3msqbVWgiYBGGr6uG6MT78=
+		</data>
+		<key>Resources/Giay phep thu vien/librsvg/THIRDPARTY.yml</key>
+		<data>
+		hYJvWx7HJePtYe4sICb2qAO9vV4=
+		</data>
+		<key>Resources/Giay phep thu vien/libtiff/LICENSE.md</key>
+		<data>
+		So+RRNlWS4DyT2nfZZ+4Kp0o998=
+		</data>
+		<key>Resources/Giay phep thu vien/libusb/COPYING</key>
+		<data>
+		yutoxG+jZlGs9ZJ3HQneeTeSa7M=
+		</data>
+		<key>Resources/Giay phep thu vien/libvorbis/COPYING</key>
+		<data>
+		iE0hukxlUE+GgB7O/i119hle9oM=
+		</data>
+		<key>Resources/Giay phep thu vien/libvpx/LICENSE</key>
+		<data>
+		Tb58HzoYM6iDM6fCghGTI+nvRPo=
+		</data>
+		<key>Resources/Giay phep thu vien/libvulkan-headers/Apache-2.0.txt</key>
+		<data>
+		K4uBUimqimHkg/tLoFiLi2xJGJA=
+		</data>
+		<key>Resources/Giay phep thu vien/libvulkan-headers/MIT.txt</key>
+		<data>
+		DoZXJORR4Ysb32lmTz31Uc+cPHM=
+		</data>
+		<key>Resources/Giay phep thu vien/libvulkan-loader/LICENSE.txt</key>
+		<data>
+		m/gST0SVpIxP1xBK6+LpVxdrkws=
+		</data>
+		<key>Resources/Giay phep thu vien/libwebp-base/COPYING</key>
+		<data>
+		Wc2Tj8vWc1se+ReBKA1utsS3xdk=
+		</data>
+		<key>Resources/Giay phep thu vien/libxml2-16/Copyright</key>
+		<data>
+		+OTh4qa+iDYI8DNuRV+EFVo6y0E=
+		</data>
+		<key>Resources/Giay phep thu vien/libxml2/Copyright</key>
+		<data>
+		+OTh4qa+iDYI8DNuRV+EFVo6y0E=
+		</data>
+		<key>Resources/Giay phep thu vien/libzlib/LICENSE</key>
+		<data>
+		WLipM7GOJHbSiZgkJqTf3kcRM7s=
+		</data>
+		<key>Resources/Giay phep thu vien/moltenvk/LICENSE</key>
+		<data>
+		K4uBUimqimHkg/tLoFiLi2xJGJA=
+		</data>
+		<key>Resources/Giay phep thu vien/mpg123/COPYING</key>
+		<data>
+		WwZJrMOf74DMy/GVeDJFlA+VH8U=
+		</data>
+		<key>Resources/Giay phep thu vien/onnxruntime-cpp/COPYING.MPL2</key>
+		<data>
+		j8wFwN2dnHbpSBIMlSDky+hftSc=
+		</data>
+		<key>Resources/Giay phep thu vien/onnxruntime-cpp/LICENSE</key>
+		<data>
+		PhDozFD2Uk2vTGLMDarjzNGH2j4=
+		</data>
+		<key>Resources/Giay phep thu vien/openh264/LICENSE</key>
+		<data>
+		TioZ6KrbislQRd7w9wEhAFPd3l4=
+		</data>
+		<key>Resources/Giay phep thu vien/openssl/LICENSE.txt</key>
+		<data>
+		xcimj0uAkps+ZvBU83u54WB4hH8=
+		</data>
+		<key>Resources/Giay phep thu vien/pango/COPYING</key>
+		<data>
+		v1C6wk5+wyXbsJxrbE3MiKfXno8=
+		</data>
+		<key>Resources/Giay phep thu vien/pcre2/LICENCE.md</key>
+		<data>
+		u8QsL9hbfBqIte7dxC+xqMaaIZU=
+		</data>
+		<key>Resources/Giay phep thu vien/pixman/COPYING</key>
+		<data>
+		O5Cq9zD6IEYPj+P9IMFtrzrKulk=
+		</data>
+		<key>Resources/Giay phep thu vien/pugixml/README.md</key>
+		<data>
+		xlCdcZ61kPkvzPI4FTrahlPO8ok=
+		</data>
+		<key>Resources/Giay phep thu vien/re2/LICENSE</key>
+		<data>
+		4xAHbuT2UhkAO/riQnZG4CNsUUE=
+		</data>
+		<key>Resources/Giay phep thu vien/sdl2/LICENSE.txt</key>
+		<data>
+		p0O+nNm2P/rFf2HwLydkw14Lduc=
+		</data>
+		<key>Resources/Giay phep thu vien/sdl3/LICENSE.txt</key>
+		<data>
+		v8biynpRLhIa1UjV7y/oL+EMFKE=
+		</data>
+		<key>Resources/Giay phep thu vien/shaderc/LICENSE</key>
+		<data>
+		ffBZWXCZu33PJdKprt+vRGX3LY0=
+		</data>
+		<key>Resources/Giay phep thu vien/snappy/COPYING</key>
+		<data>
+		w68GMJKjzYwxM1YHukZv6RiYvU4=
+		</data>
+		<key>Resources/Giay phep thu vien/spirv-tools/LICENSE</key>
+		<data>
+		GPsGdNLR9ZOnI341iCXEnmyBJjI=
+		</data>
+		<key>Resources/Giay phep thu vien/svt-av1/LICENSE.md</key>
+		<data>
+		RudpSq+RMKZAN5c53cC5cvmKcjA=
+		</data>
+		<key>Resources/Giay phep thu vien/tbb/LICENSE.txt</key>
+		<data>
+		ffBZWXCZu33PJdKprt+vRGX3LY0=
+		</data>
+		<key>Resources/Giay phep thu vien/tbb/third-party-programs.txt</key>
+		<data>
+		7lVp0Se+Tg9p6eQuQ1H/eo/zWCE=
+		</data>
+		<key>Resources/Giay phep thu vien/zstd/LICENSE</key>
+		<data>
+		1eYw7uHTUAA58uFr7SHQ8M1YCZQ=
+		</data>
+		<key>Resources/app.icns</key>
+		<data>
+		P/30mDAZkE6wK95jZYSLF54t4/o=
+		</data>
+	</dict>
+	<key>files2</key>
+	<dict>
+		<key>Frameworks/libMoltenVK.1.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			b6jYtB1e4NJgONAMRhLvmTPKmOg=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"6fa8d8b41d5ee0d26038d00c4612ef9933ca98e8"</string>
+		</dict>
+		<key>Frameworks/libSDL3.0.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			T+ltIX/FhsREP5M/D8TteTwJN44=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"4fe96d217fc586c4443f933f0fc4ed793c09378e"</string>
+		</dict>
+		<key>Frameworks/libSvtAv1Enc.4.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			/Kkn8ydGNPQgRv5E9tnfKcDDBww=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"fca927f3274634f42046fe44f6d9df29c0c3070c"</string>
+		</dict>
+		<key>Frameworks/libabsl_base.2608.0.0.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			zHRGDUpFfwfj98uxw3QUvnvoKdM=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"cc74460d4a457f07e3f7cbb1c37414be7be829d3"</string>
+		</dict>
+		<key>Frameworks/libabsl_base_cpu_detect.2608.0.0.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			Kf7YGLOcx5hwfrXGwv/Rr649x60=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"29fed818b39cc798707eb5c6c2ffd1afae3dc7ad"</string>
+		</dict>
+		<key>Frameworks/libabsl_city.2608.0.0.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			eEjbppREpYc3HDYoJJyVNij9vh8=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"7848dba69444a587371c3628249c953628fdbe1f"</string>
+		</dict>
+		<key>Frameworks/libabsl_cord.2608.0.0.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			meK1+mchVp74xUWQCY+bEKuAepI=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"99e2b5fa6721569ef8c54590098f9b10ab807a92"</string>
+		</dict>
+		<key>Frameworks/libabsl_cord_internal.2608.0.0.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			WY4VnJGSkpRg0RW64eALO5PcA+4=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"598e159c9192929460d115bae1e00b3b93dc03ee"</string>
+		</dict>
+		<key>Frameworks/libabsl_cordz_handle.2608.0.0.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			neBYYVF9TbqreBbxU62ars4oBOg=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"9de05861517d4dbaab7816f153ad9aaece2804e8"</string>
+		</dict>
+		<key>Frameworks/libabsl_cordz_info.2608.0.0.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			aCMYfiyOAL69KGIJziTxZH0oDrs=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"6823187e2c8e00bebd286209ce24f1647d280ebb"</string>
+		</dict>
+		<key>Frameworks/libabsl_crc32c.2608.0.0.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			ctbglgkOp+JIzCr7aU7o77N2CvM=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"72d6e096090ea7e248cc2afb694ee8efb3760af3"</string>
+		</dict>
+		<key>Frameworks/libabsl_crc_cord_state.2608.0.0.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			+mEyH4B771uuTtz+qmMlQ6PgXoo=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"fa61321f807bef5bae4edcfeaa632543a3e05e8a"</string>
+		</dict>
+		<key>Frameworks/libabsl_crc_internal.2608.0.0.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			5cACjv2L9CfBnnOmaDgqWXcW6uo=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"e5c0028efd8bf427c19e73a668382a597716eaea"</string>
+		</dict>
+		<key>Frameworks/libabsl_decode_rust_punycode.2608.0.0.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			hYel4/reQLECM+da3iajZlQfd7o=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"8587a5e3fade40b10233e75ade26a366541f77ba"</string>
+		</dict>
+		<key>Frameworks/libabsl_demangle_internal.2608.0.0.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			BHeBXDln/2mJyDmsq2G9C7K1WzQ=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"0477815c3967ff6989c839acab61bd0bb2b55b34"</string>
+		</dict>
+		<key>Frameworks/libabsl_demangle_rust.2608.0.0.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			Pkrzn+QSLmcRBOQKq9/LvI5OgFo=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"3e4af39fe4122e671104e40aabdfcbbc8e4e805a"</string>
+		</dict>
+		<key>Frameworks/libabsl_die_if_null.2608.0.0.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			CSB6rK8EOgBC7Ab2Mp5/xehUJCk=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"09207aacaf043a0042ec06f6329e7fc5e8542429"</string>
+		</dict>
+		<key>Frameworks/libabsl_examine_stack.2608.0.0.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			0fnyyqHyjGfSmpqswBoPixn1YsI=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"d1f9f2caa1f28c67d29a9aacc01a0f8b19f562c2"</string>
+		</dict>
+		<key>Frameworks/libabsl_hash.2608.0.0.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			mrGah9jvYb329/PB6iee8xIRxVM=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"9ab19a87d8ef61bdf6f7f3c1ea279ef31211c553"</string>
+		</dict>
+		<key>Frameworks/libabsl_hashtablez_sampler.2608.0.0.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			d7x3iPpsBwMRje9UpGYDc4lyebQ=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"77bc7788fa6c0703118def54a4660373897279b4"</string>
+		</dict>
+		<key>Frameworks/libabsl_int128.2608.0.0.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			aw2Vj8ZXXBlN1vZwO5su6XdXBGA=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"6b0d958fc6575c194dd6f6703b9b2ee977570460"</string>
+		</dict>
+		<key>Frameworks/libabsl_kernel_timeout_internal.2608.0.0.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			FuCcJQtKCRWPunea6mS7+E0yRbU=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"16e09c250b4a09158fba779aea64bbf84d3245b5"</string>
+		</dict>
+		<key>Frameworks/libabsl_leak_check.2608.0.0.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			un1UPTeXdXBadSGdOZfjBucPHg8=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"ba7d543d379775705a75219d3997e306e70f1e0f"</string>
+		</dict>
+		<key>Frameworks/libabsl_log_globals.2608.0.0.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			lRgtL2uzT+MxNcbs7/qD0uGPzkM=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"95182d2f6bb34fe33135c6eceffa83d2e18fce43"</string>
+		</dict>
+		<key>Frameworks/libabsl_log_internal_check_op.2608.0.0.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			vCw9ZlPMyz+qJghb28jzkW0RJ84=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"bc2c3d6653cccb3faa26085bdbc8f3916d1127ce"</string>
+		</dict>
+		<key>Frameworks/libabsl_log_internal_conditions.2608.0.0.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			nt0/zhWzC1evfxBSgcJJZInYGLg=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"9edd3fce15b30b57af7f105281c2496489d818b8"</string>
+		</dict>
+		<key>Frameworks/libabsl_log_internal_format.2608.0.0.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			XzuD31q2OBUPEchiRLwt4vizoJg=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"5f3b83df5ab638150f11c86244bc2de2f8b3a098"</string>
+		</dict>
+		<key>Frameworks/libabsl_log_internal_globals.2608.0.0.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			zxilcPDOzC7dGZaMQVehSt5p2SM=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"cf18a570f0cecc2edd19968c4157a14ade69d923"</string>
+		</dict>
+		<key>Frameworks/libabsl_log_internal_log_sink_set.2608.0.0.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			5skqrf/sgo1i7L2ylJOdyFG3WxA=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"e6c92aadffec828d62ecbdb294939dc851b75b10"</string>
+		</dict>
+		<key>Frameworks/libabsl_log_internal_message.2608.0.0.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			WsODErQ2KWJXvHhNcif0ycg+bQU=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"5ac38312b436296257bc784d7227f4c9c83e6d05"</string>
+		</dict>
+		<key>Frameworks/libabsl_log_internal_nullguard.2608.0.0.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			K7Ek8EjlAatF+MLRc3V1h8BJmDY=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"2bb124f048e501ab45f8c2d173757587c0499836"</string>
+		</dict>
+		<key>Frameworks/libabsl_log_internal_proto.2608.0.0.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			Myiw0pRdV/2JI4Z0v2Pb80NFwpM=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"3328b0d2945d57fd89238674bf63dbf34345c293"</string>
+		</dict>
+		<key>Frameworks/libabsl_log_internal_structured_proto.2608.0.0.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			VU7VfxMjbvT5kX5ZvzCrj5umVhU=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"554ed57f13236ef4f9917e59bf30ab8f9ba65615"</string>
+		</dict>
+		<key>Frameworks/libabsl_log_sink.2608.0.0.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			EtUpn7uot9mLEUw84Xzi7P827ek=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"12d5299fbba8b7d98b114c3ce17ce2ecff36ede9"</string>
+		</dict>
+		<key>Frameworks/libabsl_malloc_internal.2608.0.0.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			i3x5/NUsNQZVOgnaBAZAp5OiwnE=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"8b7c79fcd52c3506553a09da040640a793a2c271"</string>
+		</dict>
+		<key>Frameworks/libabsl_raw_hash_set.2608.0.0.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			I5XsMTCpgmAzBf5jWqyOorVfxU4=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"2395ec3130a982603305fe635aac8ea2b55fc54e"</string>
+		</dict>
+		<key>Frameworks/libabsl_raw_logging_internal.2608.0.0.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			fC1p/r7paNFFm+6A0UZhAIlDfnY=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"7c2d69febee968d1459bee80d146610089437e76"</string>
+		</dict>
+		<key>Frameworks/libabsl_spinlock_wait.2608.0.0.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			42OYObJpjgfmWNbrd1/XxRqf7us=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"e3639839b2698e07e658d6eb775fd7c51a9feeeb"</string>
+		</dict>
+		<key>Frameworks/libabsl_stacktrace.2608.0.0.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			KgAyF26jP5tfCJzCVmxNeKvjLTw=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"2a0032176ea33f9b5f089cc2566c4d78abe32d3c"</string>
+		</dict>
+		<key>Frameworks/libabsl_status.2608.0.0.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			F4JT2HBbWRFIdN4U2bBwRkOy4/g=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"178253d8705b59114874de14d9b0704643b2e3f8"</string>
+		</dict>
+		<key>Frameworks/libabsl_statusor.2608.0.0.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			OL9JMxCqfOOfmf8l91LGNppXzQI=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"38bf493310aa7ce39f99ff25f752c6369a57cd02"</string>
+		</dict>
+		<key>Frameworks/libabsl_str_format_internal.2608.0.0.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			MzX8NemerwNge3nZAZ9F5IOc7tA=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"3335fc35e99eaf03607b79d9019f45e4839ceed0"</string>
+		</dict>
+		<key>Frameworks/libabsl_strerror.2608.0.0.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			oLVGZBmodu2WQ1E8QXNdI+MzWw4=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"a0b5466419a876ed9643513c41735d23e3335b0e"</string>
+		</dict>
+		<key>Frameworks/libabsl_strings.2608.0.0.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			EPuuwGt+DCYJYSPL87GHKY7p5ro=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"10fbaec06b7e0c26096123cbf3b187298ee9e6ba"</string>
+		</dict>
+		<key>Frameworks/libabsl_strings_internal.2608.0.0.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			Wsq8LX0uvDKbUWw4iyRhOMjH/lM=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"5acabc2d7d2ebc329b516c388b246138c8c7fe53"</string>
+		</dict>
+		<key>Frameworks/libabsl_symbolize.2608.0.0.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			KtzMJWc53J9wY4KESlxGzce3xM0=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"2adccc256739dc9f706382844a5c46cdc7b7c4cd"</string>
+		</dict>
+		<key>Frameworks/libabsl_synchronization.2608.0.0.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			iy0uXmimyvJ382ErA5PcuKlCg/4=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"8b2d2e5e68a6caf277f3612b0393dcb8a94283fe"</string>
+		</dict>
+		<key>Frameworks/libabsl_throw_delegate.2608.0.0.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			VyVdElj3YRIlKkVdRTSYEqeC0d0=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"57255d1258f76112252a455d45349812a782d1dd"</string>
+		</dict>
+		<key>Frameworks/libabsl_time.2608.0.0.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			IMbOShJLSfCblx91LNfuGwkLkGA=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"20c6ce4a124b49f09b971f752cd7ee1b090b9060"</string>
+		</dict>
+		<key>Frameworks/libabsl_time_zone.2608.0.0.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			pRtdy43WmnrX9yq6DxQs4yeLLCI=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"a51b5dcb8dd69a7ad7f72aba0f142ce3278b2c22"</string>
+		</dict>
+		<key>Frameworks/libabsl_tracing_internal.2608.0.0.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			NE1/QFEmzt48ZRkPl33Wdw0NiKs=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"344d7f405126cede3c65190f977dd6770d0d88ab"</string>
+		</dict>
+		<key>Frameworks/libabsl_utf8_for_code_point.2608.0.0.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			rbWzYnMA47y43jMHn2Sva8kt3Y8=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"adb5b3627300e3bcb8de33079f64af6bc92ddd8f"</string>
+		</dict>
+		<key>Frameworks/libaom.3.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			rrR9tPpy7yxjIpxZXQxQl60BpWE=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"aeb47db4fa72ef2c63229c595d0c5097ad01a561"</string>
+		</dict>
+		<key>Frameworks/libavcodec.63.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			EJBQxmab4tftqSPlQw2HCUHhCHw=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"109050c6669be2d7eda923e5430d870941e1087c"</string>
+		</dict>
+		<key>Frameworks/libavformat.63.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			cJClwfkZ4RYMydwVhFHZLHTDzOU=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"7090a5c1f919e1160cc9dc158451d92c74c3cce5"</string>
+		</dict>
+		<key>Frameworks/libavutil.61.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			H/bEb7FxrirnfB1K7q9w3dwzGlM=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"1ff6c46fb171ae2ae77c1d4aeeaf70dddc331a53"</string>
+		</dict>
+		<key>Frameworks/libbrotlicommon.1.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			TzA5hcdnOjs7VFvnqmUnusJbC1o=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"4f303985c7673a3b3b545be7aa6527bac25b0b5a"</string>
+		</dict>
+		<key>Frameworks/libbrotlidec.1.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			tCq8TChplqNi+bFxELJts9sz/G8=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"b42abc4c286996a362f9b17110b26db3db33fc6f"</string>
+		</dict>
+		<key>Frameworks/libbrotlienc.1.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			I6P9/h0L4Le8zEq+QupOfD4YCgU=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"23a3fdfe1d0be0b7bccc4abe42ea4e7c3e180a05"</string>
+		</dict>
+		<key>Frameworks/libbz2.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			HwfrJEKZ3NxTV8uzWTySyCdkT2U=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"1f07eb244299dcdc5357cbb3593c92c827644f65"</string>
+		</dict>
+		<key>Frameworks/libc++.1.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			q+EMOt/e0mFBRsEfTKfsXgu2rG4=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"abe10c3adfded2614146c11f4ca7ec5e0bb6ac6e"</string>
+		</dict>
+		<key>Frameworks/libcairo.2.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			L8qpO9PwZxUrA6TBZpDpAzk43Vk=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"2fcaa93bd3f067152b03a4c16690e9033938dd59"</string>
+		</dict>
+		<key>Frameworks/libcoremltools.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			dfuYPhI7VlgFnxgacai/0v1L0Vg=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"75fb983e123b5658059f181a71a8bfd2fd4bd158"</string>
+		</dict>
+		<key>Frameworks/libcrypto.3.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			GZMqg0jZaaWrFBlbTXfJlffx8/M=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"19932a8348d969a5ab14195b4d77c995f7f1f3f3"</string>
+		</dict>
+		<key>Frameworks/libdav1d.7.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			5FMjEyuT6mO4N4RIgTk7t0hK1i4=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"e45323132b93ea63b837844881393bb7484ad62e"</string>
+		</dict>
+		<key>Frameworks/libexpat.1.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			xMNbaUlsYT1YavHmoOHUfqSH/bg=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"c4c35b69496c613d586af1e6a0e1d47ea487fdb8"</string>
+		</dict>
+		<key>Frameworks/libffi.8.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			DFG8TjjcbAEVqpoVidaiUlo9n/Q=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"0c51bc4e38dc6c0115aa9a1589d6a2525a3d9ff4"</string>
+		</dict>
+		<key>Frameworks/libfontconfig.1.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			AoRIahi/cLReOMyIYnHIGsk48zo=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"0284486a18bf70b45e38cc886271c81ac938f33a"</string>
+		</dict>
+		<key>Frameworks/libfreetype.6.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			tVR6MFnu2Sf99gXd0/qdbZJIrxg=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"b5547a3059eed927fdf605ddd3fa9d6d9248af18"</string>
+		</dict>
+		<key>Frameworks/libfribidi.0.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			PBiyJ6oKlHAZ/gUxceV+bVZwSeI=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"3c18b227aa0a947019fe053171e57e6d567049e2"</string>
+		</dict>
+		<key>Frameworks/libgdk_pixbuf-2.0.0.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			js0Q7cFpdEtyiyxSDxBg+0cAHik=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"8ecd10edc169744b728b2c520f1060fb47001e29"</string>
+		</dict>
+		<key>Frameworks/libgio-2.0.0.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			2FcHhH1jWeWJBPt8uGlYSymq0fY=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"d85707847d6359e58904fb7cb869584b29aad1f6"</string>
+		</dict>
+		<key>Frameworks/libglib-2.0.0.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			tGpC7kD9j3CqWk9NlsQ6pt78vQs=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"b46a42ee40fd8f70aa5a4f4d96c43aa6defcbd0b"</string>
+		</dict>
+		<key>Frameworks/libgmodule-2.0.0.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			lvcCSbyjqXrBmMrDbeGKEyHUenQ=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"96f70249bca3a97ac198cac36de18a1321d47a74"</string>
+		</dict>
+		<key>Frameworks/libgobject-2.0.0.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			dAG+1gZcliT5bVc8qaSM2Wf1DQ0=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"7401bed6065c9624f96d573ca9a48cd967f50d0d"</string>
+		</dict>
+		<key>Frameworks/libgraphite2.3.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			fGjDakOosh12hVdYr/5W40K5H5Q=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"7c68c36a43a8b21d76855758affe56e342b91f94"</string>
+		</dict>
+		<key>Frameworks/libharfbuzz.0.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			rfBX7L8bYYP7+2RXrA3NEVZG0h0=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"adf057ecbf1b6183fbfb6457ac0dcd115646d21d"</string>
+		</dict>
+		<key>Frameworks/libhwy.1.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			nHGN3VqcYjwLZplKYDQkmymREU0=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"9c718ddd5a9c623c0b66994a6034249b2991114d"</string>
+		</dict>
+		<key>Frameworks/libiconv.2.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			/h4rqNNaE7XQvil09Hv1jJkNRvg=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"fe1e2ba8d35a13b5d0be2974f47bf58c990d46f8"</string>
+		</dict>
+		<key>Frameworks/libintl.8.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			AYqUqFQGcCkAou/yw+8bkVPjT3k=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"018a94a85406702900a2eff2c3ef1b9153e34f79"</string>
+		</dict>
+		<key>Frameworks/libjpeg.8.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			8pGtxMkH01LFutqWyoFCRKWqWOI=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"f291adc4c907d352c5bada96ca814244a5aa58e2"</string>
+		</dict>
+		<key>Frameworks/libjxl.0.13.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			n1jWwm9m38Toar1seNwx3Ud9Gf8=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"9f58d6c26f66dfc4e86abd6c78dc31dd477d19ff"</string>
+		</dict>
+		<key>Frameworks/libjxl_cms.0.13.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			yohbO78Vx7YFzUwKMmubEV2i+0Y=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"ca885b3bbf15c7b605cd4c0a326b9b115da2fb46"</string>
+		</dict>
+		<key>Frameworks/libjxl_threads.0.13.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			UPGbokOB486ttbn9k2l4H5+VpjM=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"50f19ba24381e3ceadb5b9fd9369781f9f95a633"</string>
+		</dict>
+		<key>Frameworks/liblzma.5.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			yjtMK1ZVIi8Spv91pCzf3ZnVHYY=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"ca3b4c2b5655222f12a6ff75a42cdfdd99d51d86"</string>
+		</dict>
+		<key>Frameworks/libmp3lame.0.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			Ghg8/adJ14Rgz19mIHsFJxaW9z8=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"1a183cfda749d78460cf5f66207b05271696f73f"</string>
+		</dict>
+		<key>Frameworks/libmpg123.0.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			jKxSq2R6C6EQ9LxE5Ef8mLKUZ6A=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"8cac52ab647a0ba110f4bc44e447fc98b29467a0"</string>
+		</dict>
+		<key>Frameworks/libogg.0.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			rLArIa1Hwm0wCnQtAkTyftlkvU8=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"acb02b21ad47c26d300a742d0244f27ed964bd4f"</string>
+		</dict>
+		<key>Frameworks/libonnxruntime.1.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			givkikRoQks+mqSk/Ka5nbHR14Q=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"822be48a4468424b3e9aa4a4fca6b99db1d1d784"</string>
+		</dict>
+		<key>Frameworks/libopenh264.8.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			TQ7CyhGUeCQDzmj72449MVXhNkk=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"4d0ec2ca1194782403ce68fbdb8e3d3155e13649"</string>
+		</dict>
+		<key>Frameworks/libopus.0.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			iZvdA+CzySWTU5SpHUZw5p9IYN0=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"899bdd03e0b3c925935394a91d4670e69f4860dd"</string>
+		</dict>
+		<key>Frameworks/libpango-1.0.0.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			9KmFTWqAxkapf4SZAY+OzYxC4wM=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"f4a9854d6a80c646a97f8499018f8ecd8c42e303"</string>
+		</dict>
+		<key>Frameworks/libpangocairo-1.0.0.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			XvQSt2QDJlftCc0YmCT73C1+9dA=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"5ef412b764032657ed09cd189824fbdc2d7ef5d0"</string>
+		</dict>
+		<key>Frameworks/libpangoft2-1.0.0.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			2WZlVtQHG8YB7t8yH1EY3zCIHHY=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"d9666556d4071bc601eedf321f5118df30881c76"</string>
+		</dict>
+		<key>Frameworks/libpcre2-8.0.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			DPbMso/PrUwFNXjPXWi1yoE9NHQ=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"0cf6ccb28fcfad4c053578cf5d68b5ca813d3474"</string>
+		</dict>
+		<key>Frameworks/libpixman-1.0.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			IikpPOTFfL1zGFR8MuMBCsMtgPA=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"2229293ce4c57cbd7318547c32e3010ac32d80f0"</string>
+		</dict>
+		<key>Frameworks/libpng16.16.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			Ek/mUOwe4iQahKksNuV3q09Qf5c=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"124fe650ec1ee2241a84a92c36e577ab4f507f97"</string>
+		</dict>
+		<key>Frameworks/libprotobuf.35.1.0.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			tfkrGUsqA4cYcbVfDt/rlx628rQ=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"b5f92b194b2a03871871b55f0edfeb971eb6f2b4"</string>
+		</dict>
+		<key>Frameworks/libre2.11.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			n7NzcouLII2DK/vFfFkPGWdg3IE=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"9fb373728b8b208d832bfbc57c590f196760dc81"</string>
+		</dict>
+		<key>Frameworks/librsvg-2.2.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			mqnOH2xBQTsQRz7wkf59lhnIBrE=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"9aa9ce1f6c41413b10473ef091fe7d9619c806b1"</string>
+		</dict>
+		<key>Frameworks/libsharpyuv.0.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			se8TcGTH3n9n6YKPhxIoZS0KnNg=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"b1ef137064c7de7f67e9828f871228652d0a9cd8"</string>
+		</dict>
+		<key>Frameworks/libssl.3.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			VmhwwP2gtkzySDV2orkSbyHLHoU=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"566870c0fda0b64cf2483576a2b9126f21cb1e85"</string>
+		</dict>
+		<key>Frameworks/libswresample.7.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			mJX00Ubiis9LLXMvN2vcUPOd3MI=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"9895f4d146e28acf4b2d732f376bdc50f39ddcc2"</string>
+		</dict>
+		<key>Frameworks/libswscale.10.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			ZEHyfB6EBKYGNaVuFdOteEv0LCw=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"6441f27c1e8404a60635a56e15d3ad784bf42c2c"</string>
+		</dict>
+		<key>Frameworks/libutf8_validity.35.1.0.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			zklj+SdQPeLAGitdvDxz6KPcMDU=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"ce4963f927503de2c01a2b5dbc3c73e8a3dc3035"</string>
+		</dict>
+		<key>Frameworks/libvorbis.0.4.9.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			Phmb38LmYuvd1tI3vT/d5gW0+jw=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"3e199bdfc2e662ebddd6d237bd3fdde605b4fa3c"</string>
+		</dict>
+		<key>Frameworks/libvorbisenc.2.0.12.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			L1htxGG3VyNV9+so6RtnJtVXUg4=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"2f586dc461b7572355f7eb28e91b6726d557520e"</string>
+		</dict>
+		<key>Frameworks/libvpx.12.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			YLqVtYjRZsiaSptnL9oY+UYWSKI=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"60ba95b588d166c89a4a9b672fda18f9461648a2"</string>
+		</dict>
+		<key>Frameworks/libwebp.7.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			qMwOIp3Qx1vNfGeNtF01bAWkf2U=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"a8cc0e229dd0c75bcd7c678db45d356c05a47f65"</string>
+		</dict>
+		<key>Frameworks/libwebpmux.3.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			iXxQ2Cy+D3YMLmAa/0tqCnKzdO4=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"897c50d82cbe0f760c2e601aff4b6a0a72b374ee"</string>
+		</dict>
+		<key>Frameworks/libxml2.16.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			N6DrM16hLN87o1xtX758qhdNlGo=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"37a0eb335ea12cdf3ba35c6d5fbe7caa174d946a"</string>
+		</dict>
+		<key>Frameworks/libz.1.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			fsNac4otW2+mO7OyMEP4WT186nU=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"7ec35a738a2d5b6fa63bb3b23043f8593d7cea75"</string>
+		</dict>
+		<key>Resources/AI/bophan.001</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			NewezZ7n+FBzyZwAAgt/Z1G2lQburPaDvIZl9hF/hbA=
+			</data>
+		</dict>
+		<key>Resources/AI/canh.001</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			4e7cf4Iu1NfXB2U5yXEau4Kml4KLeP8ldN0dj4B2kyk=
+			</data>
+		</dict>
+		<key>Resources/AI/canh.002</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			n0HMQAqwtsEfGQ8JeFFbvzUrkQXKPKo5RGmmqnM8qQs=
+			</data>
+		</dict>
+		<key>Resources/AI/canh.003</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			r6rdS5QM35jQaX/9aBE74rH+9eqpo1XIBL26fdbMFg4=
+			</data>
+		</dict>
+		<key>Resources/AI/canh.004</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			Vmypurrzh3RBDwYhJZof4zSoIP58tn4Xf2DwtoOUnJU=
+			</data>
+		</dict>
+		<key>Resources/AI/mat_ai.001</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			y1SnLDQ1Qz//wR5ewOFAJ22do/K9k7pUPMHj2rFSu4Y=
+			</data>
+		</dict>
+		<key>Resources/AI/mat_ai.002</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			8lpB/x4rRgPSIK8ggqJ8WZydSZ7Rk4a+3dFpIcH9je4=
+			</data>
+		</dict>
+		<key>Resources/AI/mat_diem.001</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			PN+y2dmzz+oUIOOZ5KWAsCAIP5FEDKaNNoK9DyYmouM=
+			</data>
+		</dict>
+		<key>Resources/AI/mat_tim.001</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			wKk8L1u+D6/rJMCuNEP5+UHw4+kBngrGlFOi5jjLMkI=
+			</data>
+		</dict>
+		<key>Resources/AI/mat_yn.001</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			jyOD5N08+7RVPqhxgQf8BCMhDclk+fQoBgSATtJVL6Q=
+			</data>
+		</dict>
+		<key>Resources/AI/nguoi.001</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			qqdie5Tel4/+K8YGicF3QJxZD27vfkwakIE9B5V2w1I=
+			</data>
+		</dict>
+		<key>Resources/AI/nguoi.002</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			uDAfLcUKDgygrlYUEs80e5CCU1zLULBSgtHspWgV4jQ=
+			</data>
+		</dict>
+		<key>Resources/AI/nguoi.003</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			INlCfDse4jPQyQnx4oFVIIADHAtfpoT+OKfWaFbciCw=
+			</data>
+		</dict>
+		<key>Resources/AI/nguoi.004</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			+Ys56z8jkuhuo44EMw2tRtRYvV1apDN+5uBWaVND7hQ=
+			</data>
+		</dict>
+		<key>Resources/AI/vat_d.001</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			O2MkCmyxD6Ykhbmmcgk5dNyIEmjJC3AGh7+cB6qzM5I=
+			</data>
+		</dict>
+		<key>Resources/AI/vat_e.001</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			tIZ3bS9usBfMDfSaRmLS4zy7oD2W7L+1tLqJglIscrU=
+			</data>
+		</dict>
+		<key>Resources/AI/vat_e.002</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			W2sLA4NOyP2u8ciyz08Ka06JywtF4qxPckx0Oi+El2A=
+			</data>
+		</dict>
+		<key>Resources/AI/vat_e.003</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			dhEPIQEaOYm+XwhMTdTVNtn5x8MvgA4GRX+jdAa9nlo=
+			</data>
+		</dict>
+		<key>Resources/GIAY PHEP MAC.txt</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			yrd2jgldhuoxF77AHV8C5zwuigOiOv2WpXvCNMoPPe8=
+			</data>
+		</dict>
+		<key>Resources/Giay phep phong chu/Cormorant Garamond - OFL.txt</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			YHANNRysRlDFHz+dsxjSpCD4tFBS26JxXrX+xB8PaVY=
+			</data>
+		</dict>
+		<key>Resources/Giay phep phong chu/Great Vibes - OFL.txt</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			YQk6IfXmPe31QiKzwJmX5UwP5D44UdIThuAt3LwkbUk=
+			</data>
+		</dict>
+		<key>Resources/Giay phep phong chu/Playfair Display - OFL.txt</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			VmvoFPjpbpPfoWEBMxVX62tUZ+ngP2J8CRD+k8oSMA4=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/aom/LICENSE</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			R2Sihtiy+ur0L0QY59eijVj8j9TQCj0Kf0SwpAmd5/I=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/bzip2/LICENSE</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			xtu/goSYvoRKieqjuErbqzGZ40LrXLLtLw1Lp+wPOKM=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/cairo/COPYING</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			ZyKKn3xfm2fFj1VvG+F49i2k2eLmKFMY2MdNVnJVq98=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/cairo/COPYING-LGPL-2.1</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			np6GCMTN2lGnjMOjhfTsmi5MltXsrXSsi8pfyj5WO30=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/cairo/COPYING-MPL-1.1</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			U2kqLtbGosbsmzLdC4IN+ukeCh/N9iXKntC9+HBfzE8=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/dbus/AFL-2.1.txt</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			k7tPdBeqd1urkCbMPQryiutkRR/FqOxlGHZ4Xt2Or5s=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/dbus/COPYING</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			FQ5dCOHLXmK2WWfXkxrK0sQtmOwbu1hL67AZIcvIU8I=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/dbus/GPL-2.0-or-later.txt</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			qvE1Ry+BxbSg3Kk2flu16XUAMrW+vlRCs25MCkdDDfM=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/ffmpeg/COPYING.LGPLv2.1</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			JGBBtuz5vDLXGKYsV4d8eLXrOXtkZ+dO164mJqsYnDA=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/ffmpeg/COPYING.LGPLv3</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			2n6rt7r999OuXp8iOqW9we7ORaxWncIbOwN1ILRGR2g=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/fontconfig/COPYING</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			UaUaqYI3BP2QvMxhbN0X66u1srPpy96IbKAscAIogGc=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/freetype/FTL.TXT</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			Wl7lTFABu60c3BpXzD3UxCGZstoJ05x+5B+rAC0Cln8=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/freetype/GPLv2.TXT</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			xBIMZ1LJEMKZ472cs6Rv8mLCaDA8ogabYfkvEKVlbBg=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/fribidi/COPYING</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			IOUP56rj5WN46/BBfZ3pBPVaDmHk3zFTM+YypNNVXZU=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/gdk-pixbuf/COPYING</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			3GJlINzVOiL3J68+5Cx3DlbJemT+OtsGN5nYqwMv5VE=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/glslang/LICENSE.txt</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			F+cMZ24VIf8+RobwSiBT2Tp+KKM76N5+w3qw/3L+tnc=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/gmp/COPYING.LESSERv3</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			qFPC/+wXBXhyNA7uJCrk2Wy/K1IK4n2QPhsv7xpfnRw=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/graphite2/COPYING</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			LCcoKf8j8YLIv36hL+3qabCuFIZjEj7VJAwRfLEpycE=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/icu/LICENSE</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			4JgnZn4Ls8gIsqRjVIuoFKXmJJtnNTI01wyN/CvMQX0=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/lame/COPYING</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			5k+cWhj1aCjBCldd8TreZBqjr0USp6/mxBElaUO1eq8=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/lcms2/LICENSE</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			bb1gQ3+O+R2N4fCK11iCVH/Ukxv8w1ZqBzXyjbFITTE=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/lerc/LICENSE</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			d6i3YXJ8deIWexW/32GywLz4eSJxIovr6Ad5EGrQBnE=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/libabseil/LICENSE</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			x5p/6g48rATNQ/IOe2SOWg/4+lNE5kSw7gnKEWK2J0c=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/libass/COPYING</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			9+MGmdAnmDUef4OePTv+spzmXkTvp3NcIlRkxP19/pw=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/libbrotlicommon/LICENSE</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			PRgACONpIqTo2uwRw0x68mT+1ZYtB5JK6pKMOOhmPJQ=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/libbrotlidec/LICENSE</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			PRgACONpIqTo2uwRw0x68mT+1ZYtB5JK6pKMOOhmPJQ=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/libbrotlienc/LICENSE</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			PRgACONpIqTo2uwRw0x68mT+1ZYtB5JK6pKMOOhmPJQ=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/libcoremltools/LICENSE.txt</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			1GejUxnyW9UxAQDQasi+YviA0ctCUYHx7CuDM6EACvo=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/libcxx/LICENSE.TXT</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			U53Xrthuik8Sy90ObFDBicfXSEfk/sxkzixu46Ado4s=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/libdav1d7/COPYING</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			3ZLDwiR8VlFgb8I6Xi1qHrxazpo+ScveDhLwWtHLHuU=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/libdeflate/COPYING</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			StaQmctDdINv0nWD2ZkeKDjNhrbkZmqyay0yWCyR5zo=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/libdovi/LICENSE</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			6ddsFJsRdt5KoCAs+2pKJmoMTLcZWfQp1nDDqFf5XlI=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/libdovi/THIRDPARTY_libdovi.yml</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			IyIutSczXhdr3+Ow8x34IhcKVpxfMvP5WX+RX/kspH0=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/libexpat/COPYING</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			MbFd6CqhmoRRVhaaF6VIi/WX5WGywxjRWe1YMTmyXoc=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/libffi/LICENSE</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			F7ZNxg87aJemD5ceKIuXP2VcLtzfCLJfPD3VVJhXiBw=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/libfreetype/FTL.TXT</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			Wl7lTFABu60c3BpXzD3UxCGZstoJ05x+5B+rAC0Cln8=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/libfreetype/GPLv2.TXT</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			xBIMZ1LJEMKZ472cs6Rv8mLCaDA8ogabYfkvEKVlbBg=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/libfreetype6/FTL.TXT</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			Wl7lTFABu60c3BpXzD3UxCGZstoJ05x+5B+rAC0Cln8=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/libfreetype6/GPLv2.TXT</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			xBIMZ1LJEMKZ472cs6Rv8mLCaDA8ogabYfkvEKVlbBg=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/libglib/LGPL-2.1-or-later.txt</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			+m82Ywux4MVx00srvfGI0ISVydv1jyjKwRLzA/wfWPs=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/libharfbuzz-devel/COPYING</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			uo+BDyRVwvCOLVa7SbcvN/z2jx9PreOJd8/XNyBQrWQ=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/libharfbuzz/COPYING</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			uo+BDyRVwvCOLVa7SbcvN/z2jx9PreOJd8/XNyBQrWQ=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/libhwloc/COPYING</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			p+A9HM73n5pjafe3OFIx4WVjOeMpK7rBtxE3gtDThPQ=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/libhwy/LICENSE</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			40AnDU9kOEVpqR1UastbCU1pzkfwwBXbd6u3Tcb4Fa8=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/libiconv/COPYING.LIB</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			IOUP56rj5WN46/BBfZ3pBPVaDmHk3zFTM+YypNNVXZU=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/libintl/COPYING</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			556cigyF1zX/mBhZGOyU7X0XXvw3cBJ4euvPO4Dw2Qs=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/libjpeg-turbo/LICENSE.md</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			umvO68ug/dNUiEd8LMqMRjLOgsdNv7yH2IbOb8RDNXk=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/libjpeg-turbo/README.ijg</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			NXqB2lVXwmW+5TBnIsoig2znmx4KZIbFgCOHP6bOcjM=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/libjxl/LICENSE</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			5Zu1xca6QmqaxLqf5metFMUWaxKqJb6K8dEisU++LjY=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/liblzma/COPYING</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			YWo60mTOKbjxy5flMDexOdQGiZyo0feZZR4Xv6CYMLg=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/liblzma/COPYING.0BSD</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			CwFiXYU5Ec0OLgiNz7dDJhA0oJG7N5JGyyWhTMTHS/E=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/libogg/COPYING</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			0qtXWDNkidphwSzFu3V9pTOcSukAH5uwVitDcCSa+BQ=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/libopenvino-arm-cpu-plugin/LICENSE</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			xx0jnfkXJvxRnG63LTGOxlggYnIysveWIZ6H3PNdCrQ=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/libopenvino-arm-cpu-plugin/onednn_third-party-programs.txt</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			8bFpkd/oSI8/XwfMy6V1wxyRF1qfLI2eFWlmX4bgsvY=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/libopenvino-arm-cpu-plugin/runtime-third-party-programs.txt</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			yvQECowwQ8n9x2OMzGEHi0DOYj5p47zSvFRK5wo2iy8=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/libopenvino-arm-cpu-plugin/third-party-programs.txt</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			+yN1MTze1wWKbesLOZutxNiZrKKDOKn7ufrx9pqn5RY=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/libopenvino-auto-batch-plugin/LICENSE</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			xx0jnfkXJvxRnG63LTGOxlggYnIysveWIZ6H3PNdCrQ=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/libopenvino-auto-batch-plugin/onednn_third-party-programs.txt</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			8bFpkd/oSI8/XwfMy6V1wxyRF1qfLI2eFWlmX4bgsvY=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/libopenvino-auto-batch-plugin/runtime-third-party-programs.txt</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			yvQECowwQ8n9x2OMzGEHi0DOYj5p47zSvFRK5wo2iy8=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/libopenvino-auto-batch-plugin/third-party-programs.txt</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			+yN1MTze1wWKbesLOZutxNiZrKKDOKn7ufrx9pqn5RY=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/libopenvino-auto-plugin/LICENSE</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			xx0jnfkXJvxRnG63LTGOxlggYnIysveWIZ6H3PNdCrQ=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/libopenvino-auto-plugin/onednn_third-party-programs.txt</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			8bFpkd/oSI8/XwfMy6V1wxyRF1qfLI2eFWlmX4bgsvY=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/libopenvino-auto-plugin/runtime-third-party-programs.txt</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			yvQECowwQ8n9x2OMzGEHi0DOYj5p47zSvFRK5wo2iy8=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/libopenvino-auto-plugin/third-party-programs.txt</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			+yN1MTze1wWKbesLOZutxNiZrKKDOKn7ufrx9pqn5RY=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/libopenvino-gguf-frontend/LICENSE</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			xx0jnfkXJvxRnG63LTGOxlggYnIysveWIZ6H3PNdCrQ=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/libopenvino-gguf-frontend/onednn_third-party-programs.txt</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			8bFpkd/oSI8/XwfMy6V1wxyRF1qfLI2eFWlmX4bgsvY=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/libopenvino-gguf-frontend/runtime-third-party-programs.txt</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			yvQECowwQ8n9x2OMzGEHi0DOYj5p47zSvFRK5wo2iy8=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/libopenvino-gguf-frontend/third-party-programs.txt</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			+yN1MTze1wWKbesLOZutxNiZrKKDOKn7ufrx9pqn5RY=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/libopenvino-hetero-plugin/LICENSE</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			xx0jnfkXJvxRnG63LTGOxlggYnIysveWIZ6H3PNdCrQ=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/libopenvino-hetero-plugin/onednn_third-party-programs.txt</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			8bFpkd/oSI8/XwfMy6V1wxyRF1qfLI2eFWlmX4bgsvY=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/libopenvino-hetero-plugin/runtime-third-party-programs.txt</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			yvQECowwQ8n9x2OMzGEHi0DOYj5p47zSvFRK5wo2iy8=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/libopenvino-hetero-plugin/third-party-programs.txt</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			+yN1MTze1wWKbesLOZutxNiZrKKDOKn7ufrx9pqn5RY=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/libopenvino-ir-frontend/LICENSE</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			xx0jnfkXJvxRnG63LTGOxlggYnIysveWIZ6H3PNdCrQ=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/libopenvino-ir-frontend/onednn_third-party-programs.txt</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			8bFpkd/oSI8/XwfMy6V1wxyRF1qfLI2eFWlmX4bgsvY=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/libopenvino-ir-frontend/runtime-third-party-programs.txt</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			yvQECowwQ8n9x2OMzGEHi0DOYj5p47zSvFRK5wo2iy8=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/libopenvino-ir-frontend/third-party-programs.txt</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			+yN1MTze1wWKbesLOZutxNiZrKKDOKn7ufrx9pqn5RY=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/libopenvino-onnx-frontend/LICENSE</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			xx0jnfkXJvxRnG63LTGOxlggYnIysveWIZ6H3PNdCrQ=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/libopenvino-onnx-frontend/onednn_third-party-programs.txt</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			8bFpkd/oSI8/XwfMy6V1wxyRF1qfLI2eFWlmX4bgsvY=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/libopenvino-onnx-frontend/runtime-third-party-programs.txt</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			yvQECowwQ8n9x2OMzGEHi0DOYj5p47zSvFRK5wo2iy8=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/libopenvino-onnx-frontend/third-party-programs.txt</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			+yN1MTze1wWKbesLOZutxNiZrKKDOKn7ufrx9pqn5RY=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/libopenvino-paddle-frontend/LICENSE</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			xx0jnfkXJvxRnG63LTGOxlggYnIysveWIZ6H3PNdCrQ=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/libopenvino-paddle-frontend/onednn_third-party-programs.txt</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			8bFpkd/oSI8/XwfMy6V1wxyRF1qfLI2eFWlmX4bgsvY=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/libopenvino-paddle-frontend/runtime-third-party-programs.txt</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			yvQECowwQ8n9x2OMzGEHi0DOYj5p47zSvFRK5wo2iy8=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/libopenvino-paddle-frontend/third-party-programs.txt</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			+yN1MTze1wWKbesLOZutxNiZrKKDOKn7ufrx9pqn5RY=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/libopenvino-pytorch-frontend/LICENSE</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			xx0jnfkXJvxRnG63LTGOxlggYnIysveWIZ6H3PNdCrQ=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/libopenvino-pytorch-frontend/onednn_third-party-programs.txt</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			8bFpkd/oSI8/XwfMy6V1wxyRF1qfLI2eFWlmX4bgsvY=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/libopenvino-pytorch-frontend/runtime-third-party-programs.txt</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			yvQECowwQ8n9x2OMzGEHi0DOYj5p47zSvFRK5wo2iy8=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/libopenvino-pytorch-frontend/third-party-programs.txt</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			+yN1MTze1wWKbesLOZutxNiZrKKDOKn7ufrx9pqn5RY=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/libopenvino-tensorflow-frontend/LICENSE</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			xx0jnfkXJvxRnG63LTGOxlggYnIysveWIZ6H3PNdCrQ=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/libopenvino-tensorflow-frontend/onednn_third-party-programs.txt</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			8bFpkd/oSI8/XwfMy6V1wxyRF1qfLI2eFWlmX4bgsvY=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/libopenvino-tensorflow-frontend/runtime-third-party-programs.txt</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			yvQECowwQ8n9x2OMzGEHi0DOYj5p47zSvFRK5wo2iy8=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/libopenvino-tensorflow-frontend/third-party-programs.txt</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			+yN1MTze1wWKbesLOZutxNiZrKKDOKn7ufrx9pqn5RY=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/libopenvino-tensorflow-lite-frontend/LICENSE</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			xx0jnfkXJvxRnG63LTGOxlggYnIysveWIZ6H3PNdCrQ=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/libopenvino-tensorflow-lite-frontend/onednn_third-party-programs.txt</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			8bFpkd/oSI8/XwfMy6V1wxyRF1qfLI2eFWlmX4bgsvY=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/libopenvino-tensorflow-lite-frontend/runtime-third-party-programs.txt</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			yvQECowwQ8n9x2OMzGEHi0DOYj5p47zSvFRK5wo2iy8=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/libopenvino-tensorflow-lite-frontend/third-party-programs.txt</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			+yN1MTze1wWKbesLOZutxNiZrKKDOKn7ufrx9pqn5RY=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/libopenvino/LICENSE</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			xx0jnfkXJvxRnG63LTGOxlggYnIysveWIZ6H3PNdCrQ=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/libopenvino/onednn_third-party-programs.txt</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			8bFpkd/oSI8/XwfMy6V1wxyRF1qfLI2eFWlmX4bgsvY=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/libopenvino/runtime-third-party-programs.txt</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			yvQECowwQ8n9x2OMzGEHi0DOYj5p47zSvFRK5wo2iy8=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/libopenvino/third-party-programs.txt</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			+yN1MTze1wWKbesLOZutxNiZrKKDOKn7ufrx9pqn5RY=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/libopus/COPYING</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			AeEWfVSgltEjz237vrGVhyeIRcZIHS1m1UVmmEYHlVE=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/libpango-devel/COPYING</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			0kWAf5ADKHLRQ410HtIeJJDhF13Iqjr6XdtsjlKbWOU=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/libpango/COPYING</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			0kWAf5ADKHLRQ410HtIeJJDhF13Iqjr6XdtsjlKbWOU=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/libplacebo/LICENSE</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			s6pACsptK6HwvQO9mNA9H+dImju7JpadcgFjYK+KXJ0=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/libpng/LICENSE</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			vbCmReoYxgUH0DaDebGsVHS5IlX8wtEV4HSGp2crpSY=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/libprotobuf/LICENSE</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			bl4RcySv2UTc9n82zzKYQ7wakiKajNm7Vz16gxMP6n0=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/libre2-11/LICENSE</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			YEDNp12QsXOCkqYx2Jk0xBHvf/1UPE1qG37fyO3ylEk=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/librsvg/COPYING.LIB</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			3GJlINzVOiL3J68+5Cx3DlbJemT+OtsGN5nYqwMv5VE=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/librsvg/THIRDPARTY.yml</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			0Oj4yyI2Nc3Swi+3bkMCUP4etrxUAnahdzNMZZb6laU=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/libtiff/LICENSE.md</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			DifCOC17gUeXK7t0bgQFmhFSyND9qdA+8TmdGkM8St4=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/libusb/COPYING</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			XfBwBxmJicYi9dQd6NcD577z0OedYuJDMu5zmkUq9io=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/libvorbis/COPYING</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			7BgV21n80wKEbflJ10JIdssuLcXtFgbF+ws2eHsc9Do=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/libvpx/LICENSE</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			gmc0jVrxJiwR0aCN4vWvx3RXdV8axlhifdms9xAR1hU=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/libvulkan-headers/Apache-2.0.txt</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			z8d0m5b2O9McPEK1xHG/dWgUBT6EfBDz6wA0F7xSPTA=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/libvulkan-headers/MIT.txt</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			HKNQIiLZZ/O+V1HFX2t+5zW1ODkJw7UBSV9Ushbb8ic=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/libvulkan-loader/LICENSE.txt</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			Q8CjfmoPp/88hDs+xaT6yEtxJVjdrBA/vUwWSWYqns4=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/libwebp-base/COPYING</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			WuyGj2aeOEoiNypOihps19RMZM1FH5YMppzBcNHhOs8=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/libxml2-16/Copyright</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			XUhziEqJASKkubIK1WrG99odeWpb/PBKQnlwrJYhdiY=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/libxml2/Copyright</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			XUhziEqJASKkubIK1WrG99odeWpb/PBKQnlwrJYhdiY=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/libzlib/LICENSE</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			4y/04A2dlJMFN2NSkdo55+YScDM0v2/ejH8Whv6KRaI=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/moltenvk/LICENSE</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			z8d0m5b2O9McPEK1xHG/dWgUBT6EfBDz6wA0F7xSPTA=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/mpg123/COPYING</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			wiSCcopjSo39tP9yqW1MHtZM2PPnkzXEAXUaxZFgk2Y=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/onnxruntime-cpp/COPYING.MPL2</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			ZqMQfVrWoFiqt1PqrCBHzLLtDjlGXdD+WETaPjANUXI=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/onnxruntime-cpp/LICENSE</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			jn5gY2w6oMsDVxoahBzlaX+VUf+Ss8QmwlYWE9Fa3nA=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/openh264/LICENSE</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			3VwclmhRJTD6WpbkwprEAz1wp+6w7tekL9223XlOvbs=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/openssl/LICENSE.txt</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			fVRQyy0UJlG4r6MVtfI478gF2tgn2RujZ9hRa8nUnno=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/pango/COPYING</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			0kWAf5ADKHLRQ410HtIeJJDhF13Iqjr6XdtsjlKbWOU=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/pcre2/LICENCE.md</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			GX2Kc//uDWsJrbovnGd7X1rt4k7fiSWKaOSCSNAQ2BE=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/pixman/COPYING</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			+sknDwmHuW/0Uz/KNUjGM+Agg8u6SgFyo7FJsuQBl5M=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/pugixml/README.md</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			ZnVT2J4ocgPKbtaQ+oz8C6JLPX5iRyS/FObGOqtEkR4=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/re2/LICENSE</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			YEDNp12QsXOCkqYx2Jk0xBHvf/1UPE1qG37fyO3ylEk=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/sdl2/LICENSE.txt</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			TjelzQY5uR8chF0DfH4eHb2INZuV+SWmhbaXGhHrbIk=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/sdl3/LICENSE.txt</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			HAQLgnGzflB2NZ+P1UJA43ERQRKSTS34Hvh8fWod/f0=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/shaderc/LICENSE</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			xx0jnfkXJvxRnG63LTGOxlggYnIysveWIZ6H3PNdCrQ=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/snappy/COPYING</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			VRcgRPfiQSBxF0SKTZ1rodCSXIrWa11MCMcK36nMPeY=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/spirv-tools/LICENSE</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			fVKEeSj2B5FKEhinr9QNjQ/hVw3PCUIFwnbIqlLVqBY=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/svt-av1/LICENSE.md</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			CswvyydHK9yar4tx83BVu9rE9UZxt9ki8kG9f80N0+Y=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/tbb/LICENSE.txt</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			xx0jnfkXJvxRnG63LTGOxlggYnIysveWIZ6H3PNdCrQ=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/tbb/third-party-programs.txt</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			FjSFfrBY3OUnjFeoMriXQZB4UUX0vprNvbUR86DECRw=
+			</data>
+		</dict>
+		<key>Resources/Giay phep thu vien/zstd/LICENSE</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			cFUmZJdjPJAlt3fHjrcjWvE5IhF0gO1cZ0Z3rcOBydg=
+			</data>
+		</dict>
+		<key>Resources/app.icns</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			rHf9NsD8sJckPaHjDpcyqgEXEuNkkcPp0G2/23MDtgI=
+			</data>
+		</dict>
+	</dict>
+	<key>rules</key>
+	<dict>
+		<key>^Resources/</key>
+		<true/>
+		<key>^Resources/.*\.lproj/</key>
+		<dict>
+			<key>optional</key>
+			<true/>
+			<key>weight</key>
+			<real>1000</real>
+		</dict>
+		<key>^Resources/.*\.lproj/locversion.plist$</key>
+		<dict>
+			<key>omit</key>
+			<true/>
+			<key>weight</key>
+			<real>1100</real>
+		</dict>
+		<key>^Resources/Base\.lproj/</key>
+		<dict>
+			<key>weight</key>
+			<real>1010</real>
+		</dict>
+		<key>^version.plist$</key>
+		<true/>
+	</dict>
+	<key>rules2</key>
+	<dict>
+		<key>.*\.dSYM($|/)</key>
+		<dict>
+			<key>weight</key>
+			<real>11</real>
+		</dict>
+		<key>^(.*/)?\.DS_Store$</key>
+		<dict>
+			<key>omit</key>
+			<true/>
+			<key>weight</key>
+			<real>2000</real>
+		</dict>
+		<key>^(Frameworks|SharedFrameworks|PlugIns|Plug-ins|XPCServices|Helpers|MacOS|Library/(Automator|Spotlight|LoginItems))/</key>
+		<dict>
+			<key>nested</key>
+			<true/>
+			<key>weight</key>
+			<real>10</real>
+		</dict>
+		<key>^.*</key>
+		<true/>
+		<key>^Info\.plist$</key>
+		<dict>
+			<key>omit</key>
+			<true/>
+			<key>weight</key>
+			<real>20</real>
+		</dict>
+		<key>^PkgInfo$</key>
+		<dict>
+			<key>omit</key>
+			<true/>
+			<key>weight</key>
+			<real>20</real>
+		</dict>
+		<key>^Resources/</key>
+		<dict>
+			<key>weight</key>
+			<real>20</real>
+		</dict>
+		<key>^Resources/.*\.lproj/</key>
+		<dict>
+			<key>optional</key>
+			<true/>
+			<key>weight</key>
+			<real>1000</real>
+		</dict>
+		<key>^Resources/.*\.lproj/locversion.plist$</key>
+		<dict>
+			<key>omit</key>
+			<true/>
+			<key>weight</key>
+			<real>1100</real>
+		</dict>
+		<key>^Resources/Base\.lproj/</key>
+		<dict>
+			<key>weight</key>
+			<real>1010</real>
+		</dict>
+		<key>^[^/]+$</key>
+		<dict>
+			<key>nested</key>
+			<true/>
+			<key>weight</key>
+			<real>10</real>
+		</dict>
+		<key>^embedded\.provisionprofile$</key>
+		<dict>
+			<key>weight</key>
+			<real>20</real>
+		</dict>
+		<key>^version\.plist$</key>
+		<dict>
+			<key>weight</key>
+			<real>20</real>
+		</dict>
+	</dict>
+</dict>
+</plist>

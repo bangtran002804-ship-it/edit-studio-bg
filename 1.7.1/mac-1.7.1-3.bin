@@ -1,0 +1,17 @@
+Edit Studio BG bản Mac dùng các thư viện sau, đều liên kết động trong Contents/Frameworks:
+- FFmpeg 9.1 (libavcodec, libavformat, libavutil, libswscale, libswresample): LGPL 2.1 trở lên, bản dựng của conda-forge (lgpl), không bật thành phần GPL.
+  Mã nguồn: https://ffmpeg.org/releases/ và https://github.com/conda-forge/ffmpeg-feedstock. Người dùng có quyền thay các file .dylib này bằng bản khác tương thích.
+- Các thư viện FFmpeg cần, lấy từ conda-forge: dav1d, aom, SVT-AV1, libvpx, openh264, libjxl, libwebp, opus, vorbis, ogg (BSD); lame, mpg123, glib, gettext/libintl, cairo, pango, librsvg, gdk-pixbuf, libiconv, fribidi (LGPL, liên kết động);
+  libxml2, harfbuzz, pixman, graphite2, expat, libffi, pcre2, brotli, zlib, bzip2, xz, libpng, libjpeg-turbo, fontconfig (MIT/BSD/zlib và tương tự); OpenSSL 3 (Apache 2.0). Mã nguồn và giấy phép từng gói: https://conda-forge.org/packages/
+- SDL 3: zlib. Copyright (c) Sam Lantinga
+- MoltenVK 1.4: Apache 2.0. The Khronos Group, Brenwill
+- FreeType: FreeType License (FTL). Phần của phần mềm này dựa trên công trình của FreeType Team (www.freetype.org)
+- ONNX Runtime 1.32: MIT. Microsoft. Kèm abseil, protobuf, re2, coremltools (Apache 2.0, BSD)
+- Dear ImGui: MIT. Omar Cornut. nlohmann/json: MIT. Niels Lohmann. ed25519 của Orson Peters: zlib
+- LLVM libc++: Apache 2.0 có ngoại lệ LLVM
+- Mô hình U2-Net, MediaPipe Selfie Multiclass, MediaPipe Face Landmarker, SAM 2.1 Hiera Tiny, SFace: Apache 2.0. OpenCLIP ViT-B/32 LAION-400M, YuNet: MIT. Đã đổi sang ONNX và rút gọn.
+- FreeType 2.13.3: giấy phép FreeType (FTL). Portions of this software are copyright The FreeType Project (www.freetype.org). All rights reserved.
+- HarfBuzz 10.4.0: MIT kiểu cũ ("Old MIT"). Copyright (c) Google, Red Hat và các tác giả HarfBuzz.
+- Phông Cormorant Garamond, Playfair Display, Great Vibes: SIL Open Font License 1.1, toàn văn trong thư mục "Giay phep phong chu".
+- Phông Inter: SIL Open Font License 1.1. Biểu tượng Lucide: ISC.
+Apple, Mac, macOS, Final Cut Pro là nhãn hiệu của Apple. Adobe, Premiere Pro là nhãn hiệu của Adobe. Edit Studio BG không thuộc và không được các hãng này bảo trợ.
