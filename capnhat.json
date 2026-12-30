@@ -1,16 +1,19 @@
-6c88a598240a4300d105bcae4591c7dc60aa4e33e6feaeee196400442c4d0e13a6e5f46913b96e2b0c2dce656ffaf79b1702e595833a244b637585fb25a81503
+a0061e4ae20cfbdd294853850f138fbc72a479a4707dae7e3e8e34a07e57c2b3d1e45e49d510f82137f7627b3d2671195678198b914bc4b588bafde3cfcbb402
 {
  "app": "Edit Studio BG",
- "ban": "1.7.2",
+ "ban": "1.7.5",
  "moi": [
-  "Màn hình đầu có mục Cập nhật, bấm Kiểm tra bản mới"
+  "Chống rung không còn làm hình gợn sóng hay méo khung. Phim cũ tự dùng kiểu mới.",
+  "Phát phim mượt hơn khi dựng bằng file gốc nặng.",
+  "Bảng chọn LUT không còn chớp đen khi đang phát.",
+  "Phim đem từ iPhone sang: để file quay gốc trong thư mục File goc là app tự nối."
  ],
  "win": [
   {
    "ten": "Edit Studio BG.exe",
-   "url": "https://raw.githubusercontent.com/bangtran002804-ship-it/edit-studio-bg/main/win-1.7.2-0.bin",
-   "co": 9585152,
-   "sha512": "0be26ee84ece3c40d3c3d6bac787b448032f0c9e2ca315f0c3719bda60f77a01a61f61ca9c92a0ef819440ee0be09ea71aef809d31486e9e5748329f105fe6bd"
+   "url": "https://raw.githubusercontent.com/bangtran002804-ship-it/edit-studio-bg/main/win-1.7.5-0.bin",
+   "co": 9671680,
+   "sha512": "893aef75e76f98003de4d0687d450fadfcbba91ee9e51ecf82372dab52518616064b6315be4f92b9e615a361cdc73861eb92cf439857bc3800612e749362781d"
   },
   {
    "ten": "GIAY PHEP.txt",
@@ -20,9 +23,9 @@
   },
   {
    "ten": "HUONG DAN.txt",
-   "url": "https://raw.githubusercontent.com/bangtran002804-ship-it/edit-studio-bg/main/win-1.7.2-2.bin",
-   "co": 22776,
-   "sha512": "7e9ea0e422e1996a828f0d9a87d4007750bed8646345ff6afbd040531191f495a61bc60d01bae011a28a847384ac281dbf3b5046dee784422068213f1f98d09f"
+   "url": "https://raw.githubusercontent.com/bangtran002804-ship-it/edit-studio-bg/main/win-1.7.5-2.bin",
+   "co": 23549,
+   "sha512": "1c2725708ba8aa6bf5b463daf1f9844f39ab871a57c24ed149d851e2fcd50b8a61e9cf69813a450f0fdf19a9907e8fd091b0174effde0a6f0308bd4c28137f66"
   },
   {
    "ten": "avcodec-61.dll",
@@ -64,9 +67,9 @@
  "mac": [
   {
    "ten": "Contents/MacOS/Edit Studio BG",
-   "url": "https://raw.githubusercontent.com/bangtran002804-ship-it/edit-studio-bg/main/mac-1.7.2-0.bin",
-   "co": 11369872,
-   "sha512": "6a8c031aeb31e9292396c273dc9ec1392c80b1e01b0eb3208e4f126df590cb734dc9bb909c939a26f0eff174e443e133fcbc480713ece43172bb95cedadcfb2f"
+   "url": "https://raw.githubusercontent.com/bangtran002804-ship-it/edit-studio-bg/main/mac-1.7.5-0.bin",
+   "co": 11479088,
+   "sha512": "615b7214654a2b705b2eea7f4dd5c3084e092a1f1f50b6f62ec92ca0d214eef4a3684891af12d13901a0890b6e4316bb8efb31e634caea51059a2325b20c2ed7"
   },
   {
    "ten": "Contents/_CodeSignature/CodeResources",
@@ -76,9 +79,9 @@
   },
   {
    "ten": "Contents/Info.plist",
-   "url": "https://raw.githubusercontent.com/bangtran002804-ship-it/edit-studio-bg/main/mac-1.7.2-2.bin",
+   "url": "https://raw.githubusercontent.com/bangtran002804-ship-it/edit-studio-bg/main/mac-1.7.5-2.bin",
    "co": 2680,
-   "sha512": "c752c9da8bc99027871fe543dea615122d728f8da7914d0851732da31dc3bae067677b69fa77c96e1db014f2b64aaa06e2ec7df614e7ed31dc71b6943f93bd56"
+   "sha512": "31d333f1aab17e0e9f39853b2c9d0bca231d6bba42f1c0a31b6606777b66fdbc290ae67be0a844ec50bb7f6f2b024816a344fa2725de2d271742d1b2e94660ac"
   },
   {
    "ten": "Contents/Resources/GIAY PHEP MAC.txt",
